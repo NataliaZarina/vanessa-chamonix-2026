@@ -1,0 +1,814 @@
+:root {
+  --snow: #f7f5ef;
+  --paper: #fffdf8;
+  --mist: #e8eef0;
+  --granite: #293238;
+  --granite-2: #59656b;
+  --larch: #154a42;
+  --larch-2: #2f6b5e;
+  --lake: #2f7f9f;
+  --ice: #d8edf2;
+  --alpenglow: #d98b63;
+  --sun: #f1c46b;
+  --moss: #8aa05e;
+  --line: rgba(41, 50, 56, 0.14);
+  --shadow: 0 18px 50px rgba(24, 41, 48, 0.14);
+  --radius: 8px;
+  --max: 1180px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(216, 237, 242, 0.75), transparent 34rem),
+    linear-gradient(180deg, #fbfaf5 0%, var(--snow) 42%, #eef3ef 100%);
+  color: var(--granite);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+a {
+  color: var(--lake);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--paper);
+  color: var(--larch);
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.shell-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 0.8rem clamp(1rem, 3vw, 2rem);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.58);
+  background: rgba(247, 245, 239, 0.84);
+  backdrop-filter: blur(18px);
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 14rem;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--larch);
+  color: var(--paper);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  box-shadow: 0 8px 24px rgba(21, 74, 66, 0.25);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--alpenglow);
+  font-size: 0.71rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  color: var(--larch);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.1;
+}
+
+h2 {
+  margin-bottom: 0.65rem;
+  color: var(--larch);
+  font-size: clamp(1.65rem, 4vw, 3rem);
+  line-height: 1.04;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin-bottom: 0.5rem;
+  color: var(--granite);
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  padding-bottom: 0.1rem;
+}
+
+.nav-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--granite-2);
+  padding: 0.56rem 0.78rem;
+  white-space: nowrap;
+}
+
+.nav-button svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.nav-button:hover,
+.nav-button[aria-current="page"] {
+  background: var(--paper);
+  color: var(--larch);
+  box-shadow: 0 8px 20px rgba(41, 50, 56, 0.08);
+}
+
+.mobile-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  display: none;
+  gap: 0.15rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: 0.42rem 0.45rem calc(0.42rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  background: rgba(255, 253, 248, 0.94);
+  backdrop-filter: blur(18px);
+  scrollbar-width: none;
+}
+
+.mobile-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-nav .nav-button {
+  flex: 0 0 4.85rem;
+  flex-direction: column;
+  gap: 0.16rem;
+  border-radius: 7px;
+  padding: 0.34rem 0.2rem;
+  font-size: 0.69rem;
+}
+
+.mobile-nav .nav-button svg {
+  width: 1.08rem;
+  height: 1.08rem;
+}
+
+.app-shell {
+  width: min(var(--max), calc(100% - clamp(1.1rem, 5vw, 3rem)));
+  margin: 0 auto;
+  padding: 1.5rem 0 4rem;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  min-height: clamp(31rem, 72vh, 45rem);
+  overflow: hidden;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(90deg, rgba(7, 23, 28, 0.72) 0%, rgba(15, 45, 52, 0.42) 48%, rgba(15, 45, 52, 0.06) 100%),
+    url("assets/lac-blanc-2000.jpg") center 58% / cover;
+  color: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.hero-content {
+  display: grid;
+  align-content: end;
+  gap: 1rem;
+  width: min(42rem, 100%);
+  padding: clamp(1.25rem, 5vw, 3rem);
+}
+
+.hero h2 {
+  color: var(--paper);
+  text-wrap: balance;
+}
+
+.hero p {
+  max-width: 38rem;
+  color: rgba(255, 253, 248, 0.9);
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+}
+
+.hero-credit {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.6rem;
+  padding: 0.25rem 0.42rem;
+  border-radius: 999px;
+  background: rgba(7, 23, 28, 0.48);
+  color: rgba(255, 253, 248, 0.82);
+  font-size: 0.68rem;
+}
+
+.badge-row,
+.action-row,
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.badge,
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: fit-content;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.14);
+  color: inherit;
+  padding: 0.42rem 0.62rem;
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+
+.pill {
+  border-color: var(--line);
+  background: var(--paper);
+  color: var(--larch);
+}
+
+.pill.blue {
+  color: #1b5c7a;
+}
+
+.pill.warm {
+  color: #995934;
+}
+
+.pill.green {
+  color: var(--larch);
+}
+
+.primary-button,
+.secondary-button,
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.55rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.68rem 0.92rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.primary-button {
+  background: var(--larch);
+  color: var(--paper);
+}
+
+.secondary-button,
+.icon-button {
+  background: var(--paper);
+  color: var(--larch);
+  border-color: var(--line);
+}
+
+.primary-button svg,
+.secondary-button svg,
+.icon-button svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.section-band {
+  margin-top: clamp(1.1rem, 4vw, 2rem);
+  padding: clamp(1rem, 4vw, 2rem) 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-heading p {
+  max-width: 48rem;
+  color: var(--granite-2);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.78);
+  box-shadow: 0 12px 34px rgba(41, 50, 56, 0.08);
+}
+
+.card-inner {
+  padding: clamp(1rem, 3vw, 1.35rem);
+}
+
+.card p:last-child,
+.card ul:last-child,
+.card ol:last-child {
+  margin-bottom: 0;
+}
+
+.metric-card {
+  min-height: 9.25rem;
+}
+
+.metric-number {
+  margin: 0.1rem 0;
+  color: var(--larch);
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 900;
+  line-height: 0.92;
+}
+
+.soft-list {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.soft-list li {
+  position: relative;
+  padding-left: 1.15rem;
+  color: var(--granite-2);
+}
+
+.soft-list li::before {
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--alpenglow);
+  content: "";
+}
+
+.timeline {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: minmax(6.4rem, 10rem) 1fr;
+  gap: 1rem;
+  border-left: 3px solid var(--larch-2);
+  padding: 0.25rem 0 0.25rem 1rem;
+}
+
+.timeline-date {
+  color: var(--larch);
+  font-weight: 900;
+}
+
+.timeline-location {
+  color: var(--alpenglow);
+  font-size: 0.8rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.split-panel {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(1rem, 4vw, 2rem);
+  align-items: center;
+}
+
+.image-panel {
+  min-height: 28rem;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(180deg, rgba(21, 74, 66, 0.05), rgba(21, 74, 66, 0.28)),
+    url("assets/mer-de-glace-1800.jpg") center / cover,
+    linear-gradient(135deg, var(--ice), #bcd9e4);
+  box-shadow: var(--shadow);
+}
+
+.route-stat {
+  display: grid;
+  gap: 0.2rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.8rem;
+}
+
+.route-stat strong {
+  color: var(--larch);
+  font-size: 1.25rem;
+}
+
+.checklist-toolbar {
+  position: sticky;
+  top: 4.55rem;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.92);
+  padding: 0.75rem;
+  backdrop-filter: blur(14px);
+}
+
+.progress-wrap {
+  flex: 1 1 14rem;
+  min-width: 12rem;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.35rem;
+  color: var(--granite-2);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.progress-bar {
+  overflow: hidden;
+  height: 0.58rem;
+  border-radius: 999px;
+  background: var(--mist);
+}
+
+.progress-bar span {
+  display: block;
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--larch), var(--lake), var(--alpenglow));
+  transition: width 180ms ease;
+}
+
+.check-section {
+  margin-bottom: 1rem;
+}
+
+.check-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.check-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  border-top: 1px solid var(--line);
+  padding: 0.8rem 0;
+}
+
+.check-item:first-of-type {
+  border-top: 0;
+}
+
+.check-item input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  accent-color: var(--larch);
+}
+
+.check-item label {
+  display: grid;
+  gap: 0.22rem;
+}
+
+.check-item strong {
+  color: var(--granite);
+}
+
+.check-item small {
+  color: var(--granite-2);
+}
+
+.shop-table {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.shop-row {
+  display: grid;
+  grid-template-columns: 1fr minmax(14rem, 0.8fr);
+  gap: 1rem;
+  align-items: start;
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+}
+
+.shop-row:first-child {
+  border-top: 0;
+}
+
+.option-list {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.option-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 850;
+}
+
+.option-list svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.note-box {
+  border-left: 4px solid var(--alpenglow);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: rgba(217, 139, 99, 0.12);
+  padding: 1rem;
+}
+
+.calm-box {
+  border-left: 4px solid var(--lake);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: rgba(47, 127, 159, 0.11);
+  padding: 1rem;
+}
+
+.quote-panel {
+  border-radius: var(--radius);
+  background: var(--larch);
+  color: var(--paper);
+  padding: clamp(1.2rem, 4vw, 2rem);
+  box-shadow: var(--shadow);
+}
+
+.quote-panel h3,
+.quote-panel p {
+  color: var(--paper);
+}
+
+.source-list {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.source-list li {
+  border-top: 1px solid var(--line);
+  padding-top: 0.65rem;
+}
+
+.source-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.loading-panel,
+.noscript {
+  display: grid;
+  place-items: center;
+  min-height: 55vh;
+  color: var(--granite-2);
+}
+
+.loading-ridge {
+  width: 9rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  clip-path: polygon(0 100%, 12% 68%, 22% 78%, 36% 38%, 47% 72%, 61% 18%, 78% 62%, 88% 50%, 100% 100%);
+  background: linear-gradient(90deg, var(--larch), var(--lake), var(--alpenglow));
+  animation: ridgePulse 1.25s ease-in-out infinite alternate;
+}
+
+@keyframes ridgePulse {
+  from {
+    opacity: 0.55;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-0.25rem);
+  }
+}
+
+.site-footer {
+  width: min(var(--max), calc(100% - clamp(1.1rem, 5vw, 3rem)));
+  margin: 0 auto;
+  padding: 0 0 5rem;
+  color: var(--granite-2);
+  font-size: 0.86rem;
+}
+
+@media (max-width: 980px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: flex;
+  }
+
+  .app-shell {
+    padding-bottom: 6.25rem;
+  }
+
+  .grid.three,
+  .grid.four,
+  .grid.two,
+  .split-panel,
+  .shop-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 38rem;
+    background:
+      linear-gradient(180deg, rgba(7, 23, 28, 0.72) 0%, rgba(7, 23, 28, 0.4) 58%, rgba(7, 23, 28, 0.2) 100%),
+      url("assets/lac-blanc-2000.jpg") center 58% / cover;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .checklist-toolbar {
+    top: 4.35rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .shell-header {
+    padding: 0.68rem 0.88rem;
+  }
+
+  .brand-lockup {
+    min-width: 0;
+  }
+
+  .brand-mark {
+    width: 2.35rem;
+    height: 2.35rem;
+    font-size: 0.85rem;
+  }
+
+  .eyebrow {
+    font-size: 0.62rem;
+  }
+
+  h1 {
+    font-size: 1rem;
+  }
+
+  .app-shell {
+    width: min(100% - 1rem, var(--max));
+    padding-top: 0.75rem;
+  }
+
+  .hero {
+    border-radius: 0;
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
+  }
+
+  .hero-content {
+    padding: 1rem;
+  }
+
+  .card-inner {
+    padding: 0.95rem;
+  }
+
+  .mobile-nav .nav-button {
+    flex-basis: 4.45rem;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .shell-header,
+  .mobile-nav,
+  .site-footer,
+  .hero,
+  .no-print,
+  .desktop-nav {
+    display: none !important;
+  }
+
+  .app-shell {
+    width: 100%;
+    padding: 0;
+  }
+
+  .card {
+    break-inside: avoid;
+    border: 1px solid #ddd;
+    box-shadow: none;
+  }
+
+  .checklist-toolbar {
+    position: static;
+    border: 0;
+  }
+}

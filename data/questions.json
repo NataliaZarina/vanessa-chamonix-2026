@@ -1,0 +1,37 @@
+[
+  {
+    "question": "What is Vanessa's assigned hiking group: easy/day hike, overnighter, or hard overnighter?",
+    "whyItMatters": "Backpack volume, spare clothing, food, and mental prep all depend on this.",
+    "status": "Ask firm/group leader"
+  },
+  {
+    "question": "What is the exact route name and trailhead for July 9?",
+    "whyItMatters": "Lac Blanc from Flégère is 7 km with 500 m gain; Index is shorter but lift-dependent; other routes may change the difficulty profile.",
+    "status": "TBC"
+  },
+  {
+    "question": "Where exactly is the overnight camp/refuge and what bathroom setup is available?",
+    "whyItMatters": "This changes toiletries, toilet paper strategy, sleep layers, and anxiety level.",
+    "status": "TBC"
+  },
+  {
+    "question": "Is vegetarian lunch guaranteed, and will there be vegetarian dinner/breakfast at camp?",
+    "whyItMatters": "The memo says picnic lunch is provided, but Vanessa should not depend on salami/jerky-style snack defaults.",
+    "status": "Ask now"
+  },
+  {
+    "question": "Can the hotel store suitcases during the hike, and will bags be secured/tagged?",
+    "whyItMatters": "The two-bag plan assumes non-hiking clothes stay at the hotel.",
+    "status": "Likely yes, confirm"
+  },
+  {
+    "question": "Does the Thursday 6 p.m. boot sizing apply to Vanessa's subgroup?",
+    "whyItMatters": "The memo says glacier boots/crampons/harness/helmet are guide-provided, but missing sizing would create avoidable stress.",
+    "status": "Confirm"
+  },
+  {
+    "question": "What is the firm emergency contact and local guide company name?",
+    "whyItMatters": "Needed for the Emergency + Links page and for her husband/family.",
+    "status": "TBC"
+  }
+]

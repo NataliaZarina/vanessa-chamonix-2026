@@ -1,0 +1,720 @@
+{
+  "packWeightTargets": {
+    "gear": "Less than 7 lb, excluding water",
+    "clothing": "Less than 7 lb in the hiking pack",
+    "food": "Less than 2 lb",
+    "total": "Around 15 lb including water"
+  },
+  "storePlan": [
+    {
+      "store": "REI Boca Raton",
+      "address": "9560 Glades Road, Suite 165, Boca Raton, FL 33434",
+      "phone": "(561) 208-3705",
+      "url": "https://www.rei.com/stores/boca-raton",
+      "useFor": "Footwear fitting, hiking pack fitting, poles, rain shell/pants, socks, headlamp, water system, blister care."
+    },
+    {
+      "store": "Order online backup",
+      "address": "Ship to home or ship to REI pickup",
+      "phone": "",
+      "url": "https://www.rei.com/",
+      "useFor": "Specific sizes/colors after trying category fit in person."
+    }
+  ],
+  "providedByGuides": [
+    "Overnight tents",
+    "Sleeping bags",
+    "Sleeping pads",
+    "Saturday glacier boots",
+    "Crampons",
+    "Harness",
+    "Helmet",
+    "Glacier-specific poles or mountaineering equipment"
+  ],
+  "items": [
+    {
+      "id": "footwear",
+      "category": "Footwear",
+      "item": "Hiking boots, strong-soled trail hikers, or trail runners",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear on hike",
+      "weightTarget": "On feet, not counted in pack",
+      "buyAtREI": true,
+      "whereToBuy": "Try in person at REI Boca Raton. Walk ramps/stairs in store, then wear daily before flying.",
+      "decision": "For a first alpine hike, choose the shoe that is comfortable immediately with hiking socks. Waterproof mid boots are reassuring; trail runners are lighter if ankles feel stable.",
+      "notes": "Do not save these for the trip. Break them in with loaded walks before July 5.",
+      "options": [
+        {
+          "name": "Salomon X Ultra 5 Mid GORE-TEX - women's",
+          "url": "https://www.rei.com/search?q=Salomon+X+Ultra+5+Mid+GORE-TEX+women",
+          "why": "Supportive, waterproof, grippy, and appropriate for rocky wet alpine trails."
+        },
+        {
+          "name": "HOKA Speedgoat 7 or Speedgoat GTX - women's",
+          "url": "https://www.hoka.com/en/us/search/?q=Speedgoat%207%20women",
+          "why": "Light, cushioned trail option with strong grip; best if she prefers sneakers and has stable ankles."
+        }
+      ]
+    },
+    {
+      "id": "daypack",
+      "category": "Pack",
+      "item": "20-30 L hiking backpack",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Aim under 3 lb empty",
+      "buyAtREI": true,
+      "whereToBuy": "Fit in person with 10-15 lb of store weight. Hip belt should carry weight without bruising.",
+      "decision": "Choose 24-28 L for the overnight. A real hip belt is worth it.",
+      "notes": "Easy hike memo says about 20 L or less; hard hike up to 30 L. The overnighter needs room for layers but not camping gear.",
+      "options": [
+        {
+          "name": "Osprey Tempest 24 Women's Pack",
+          "url": "https://www.rei.com/search?q=Osprey+Tempest+24+Womens+Pack",
+          "why": "Dialed women's fit, light frame, hip belt pockets, hydration-compatible."
+        },
+        {
+          "name": "Gregory Juno 24 H2O Women's Hydration Pack",
+          "url": "https://www.rei.com/search?q=Gregory+Juno+24+H2O+Womens+Hydration+Pack",
+          "why": "Ventilated, comfortable, includes hydration setup on many versions."
+        }
+      ]
+    },
+    {
+      "id": "trekking-poles",
+      "category": "Stability",
+      "item": "Trekking poles",
+      "required": true,
+      "source": "Firm memo - highly recommended",
+      "packSection": "Carry on hike",
+      "weightTarget": "Around 1 lb per pair",
+      "buyAtREI": true,
+      "whereToBuy": "Buy in person if possible so staff can show height adjustment.",
+      "decision": "Worth buying. They turn steep descents into a controlled walk and save knees.",
+      "notes": "Guide-provided glacier poles do not replace hiking poles unless the firm explicitly says so.",
+      "options": [
+        {
+          "name": "Black Diamond Trail Back Trekking Poles",
+          "url": "https://www.rei.com/search?q=Black+Diamond+Trail+Back+Trekking+Poles",
+          "why": "Reliable, simple adjusters, good first pair."
+        },
+        {
+          "name": "LEKI Cressida or Makalu Lite women's trekking poles",
+          "url": "https://www.rei.com/search?q=LEKI+Cressida+trekking+poles",
+          "why": "More premium feel, comfortable grips, durable for future hiking."
+        }
+      ]
+    },
+    {
+      "id": "hydration",
+      "category": "Hydration",
+      "item": "2-3 L water capacity",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "2 liters water is about 4.4 lb; 3 liters is about 6.6 lb",
+      "buyAtREI": true,
+      "whereToBuy": "Buy in person; test that bottles fit pack side pockets.",
+      "decision": "Best setup: 2 L bladder plus one 1 L bottle, or two 1 L bottles if she hates bladders.",
+      "notes": "Start the hike full. Refill whenever guides say there is water.",
+      "options": [
+        {
+          "name": "Osprey Hydraulics 2 L Reservoir",
+          "url": "https://www.rei.com/search?q=Osprey+Hydraulics+2L+reservoir",
+          "why": "Clean hydration bladder option that pairs well with Osprey/Gregory packs."
+        },
+        {
+          "name": "Nalgene 32 oz Wide-Mouth Bottle - buy two",
+          "url": "https://www.rei.com/search?q=Nalgene+32+oz+wide+mouth+bottle",
+          "why": "Simple, durable, easier to monitor intake, no bladder cleaning."
+        }
+      ]
+    },
+    {
+      "id": "headlamp",
+      "category": "Safety",
+      "item": "Headlamp or flashlight with fresh battery",
+      "required": true,
+      "source": "Firm memo - a must for overnight",
+      "packSection": "Carry on hike",
+      "weightTarget": "Under 4 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Buy at REI and test it before packing.",
+      "decision": "Headlamp beats flashlight because hands stay free in camp.",
+      "notes": "Pack it where it can be found in the dark.",
+      "options": [
+        {
+          "name": "Petzl Actik Core Headlamp",
+          "url": "https://www.rei.com/search?q=Petzl+Actik+Core+Headlamp",
+          "why": "Bright, rechargeable, reliable for camp and surprise late returns."
+        },
+        {
+          "name": "Black Diamond Spot 400-R Headlamp",
+          "url": "https://www.rei.com/search?q=Black+Diamond+Spot+400-R+Headlamp",
+          "why": "Rechargeable, weather-resistant, strong value."
+        }
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "Health",
+      "item": "Regular medications",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Minimal",
+      "buyAtREI": false,
+      "whereToBuy": "Bring from home in original packaging when practical.",
+      "decision": "Carry essential meds on the hike and in the plane personal item.",
+      "notes": "Medical questions belong with Vanessa's doctor.",
+      "options": []
+    },
+    {
+      "id": "toilet-paper",
+      "category": "Bathroom",
+      "item": "Small amount of toilet paper in large zip bag",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Minimal",
+      "buyAtREI": false,
+      "whereToBuy": "Use from home; pack in quart or gallon freezer bag.",
+      "decision": "Bring a small folded amount, not a roll.",
+      "notes": "Pack out used paper if no proper toilet/trash option is available.",
+      "options": []
+    },
+    {
+      "id": "sunglasses",
+      "category": "Sun",
+      "item": "Sunglasses",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear / carry",
+      "weightTarget": "Minimal",
+      "buyAtREI": true,
+      "whereToBuy": "Buy polarized sport sunglasses at REI or online; avoid fashion frames that slide while sweating.",
+      "decision": "Choose secure fit over fashion. Glacier and lake reflection can be harsh.",
+      "notes": "Use a retainer strap if they tend to slip.",
+      "options": [
+        {
+          "name": "Goodr polarized sport sunglasses",
+          "url": "https://goodr.com/collections/all-models",
+          "why": "Light, secure, affordable, and cheerful without being precious."
+        },
+        {
+          "name": "Sunski Treeline or Headland sunglasses",
+          "url": "https://sunski.com/collections/sunglasses",
+          "why": "More polished look with secure outdoor function."
+        }
+      ]
+    },
+    {
+      "id": "sun-protection",
+      "category": "Sun",
+      "item": "Sunscreen and lip balm with SPF",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Travel size",
+      "buyAtREI": true,
+      "whereToBuy": "Buy travel sizes at REI, Target, or a Geneva/Chamonix pharmacy.",
+      "decision": "SPF 30-50, sweat-resistant, plus separate lip SPF.",
+      "notes": "Apply before start; reapply at lunch and after sweating.",
+      "options": [
+        {
+          "name": "Supergoop! PLAY Everyday Lotion SPF 50",
+          "url": "https://supergoop.com/products/play-everyday-lotion",
+          "why": "Reliable sweat-resistant face/body option in travel sizes."
+        },
+        {
+          "name": "Sun Bum SPF 30 Sunscreen Lip Balm",
+          "url": "https://www.sunbum.com/products/sunscreen-lip-balm-spf-30",
+          "why": "Small, easy to stash, better than burnt alpine lips."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "category": "Documents",
+      "item": "Cash, credit card, passport, medical insurance card",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Minimal",
+      "buyAtREI": false,
+      "whereToBuy": "Bring from home.",
+      "decision": "Carry originals/essentials in a small waterproof pouch; keep digital copies offline.",
+      "notes": "Passport may be safer locked at hotel if guides confirm it is not needed. Until confirmed, carry it protected.",
+      "options": []
+    },
+    {
+      "id": "camp-pillow",
+      "category": "Sleep",
+      "item": "Camping pillow",
+      "required": false,
+      "source": "Firm memo - optional for overnight",
+      "packSection": "Carry on hike",
+      "weightTarget": "2-4 oz if inflatable",
+      "buyAtREI": true,
+      "whereToBuy": "Buy only if sleep comfort matters; otherwise use packed puffy in a shirt.",
+      "decision": "Optional comfort item. Worth it for anxious sleepers if it stays tiny.",
+      "notes": "Do not bring a normal travel pillow.",
+      "options": [
+        {
+          "name": "Sea to Summit Aeros Ultralight Pillow",
+          "url": "https://www.rei.com/search?q=Sea+to+Summit+Aeros+Ultralight+Pillow",
+          "why": "Tiny, light, better than a bundled jacket."
+        },
+        {
+          "name": "NEMO Fillo Elite Pillow",
+          "url": "https://www.rei.com/search?q=NEMO+Fillo+Elite+Pillow",
+          "why": "More comfortable while still backpackable."
+        }
+      ]
+    },
+    {
+      "id": "phone-power",
+      "category": "Electronics",
+      "item": "Cell phone and fully charged battery pack",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "5-8 oz",
+      "buyAtREI": false,
+      "whereToBuy": "Order online before departure.",
+      "decision": "10,000 mAh is plenty for one overnight plus photos.",
+      "notes": "Download offline maps and key PDFs before leaving Miami.",
+      "options": [
+        {
+          "name": "Nitecore NB10000 Gen 3 Power Bank",
+          "url": "https://www.nitecorestore.com/Nitecore-NB10000-GEN3-Power-Bank-p/bat-nite-nb10000-gen3.htm",
+          "why": "Very light for 10,000 mAh; popular for hiking."
+        },
+        {
+          "name": "Anker Nano Power Bank 10K",
+          "url": "https://www.anker.com/products/a1259",
+          "why": "Reliable everyday brand; useful beyond this trip."
+        }
+      ]
+    },
+    {
+      "id": "puffy",
+      "category": "Warmth",
+      "item": "Puffy jacket",
+      "required": true,
+      "source": "Firm memo - do not forget",
+      "packSection": "Carry on hike",
+      "weightTarget": "8-13 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Try at REI with rain shell over it. It must compress small.",
+      "decision": "This is the emergency warmth layer, not a fashion extra.",
+      "notes": "Synthetic handles damp better; down is lighter. Either is fine if packable.",
+      "options": [
+        {
+          "name": "Patagonia Nano Puff Jacket - women's",
+          "url": "https://www.patagonia.com/product/womens-nano-puff-jacket/84217.html",
+          "why": "Classic synthetic puffy: packable, warm, damp-tolerant."
+        },
+        {
+          "name": "REI Co-op 650 Down Jacket - women's",
+          "url": "https://www.rei.com/search?q=REI+Co-op+650+Down+Jacket+women",
+          "why": "Good value, light, and easy to find at REI."
+        }
+      ]
+    },
+    {
+      "id": "hiking-pants",
+      "category": "Clothing",
+      "item": "Lightweight hiking pants",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear on hike",
+      "weightTarget": "8-12 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Try on in person; squat, step up, and sit.",
+      "decision": "Avoid leggings-only unless she is comfortable with wind/cold and abrasion. Pants are more protective.",
+      "notes": "Neutral color can work for travel too.",
+      "options": [
+        {
+          "name": "prAna Halle Pant II - women's",
+          "url": "https://www.rei.com/search?q=prAna+Halle+Pant+II+women",
+          "why": "Polished enough for travel, stretchy enough for hiking."
+        },
+        {
+          "name": "Outdoor Research Ferrosi Pants - women's",
+          "url": "https://www.outdoorresearch.com/search?q=ferrosi%20women%20pants",
+          "why": "Light, breathable, durable, excellent alpine-travel crossover."
+        }
+      ]
+    },
+    {
+      "id": "short-sleeve-shirt",
+      "category": "Clothing",
+      "item": "Short-sleeve quick-dry shirt",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear or carry",
+      "weightTarget": "3-5 oz",
+      "buyAtREI": true,
+      "whereToBuy": "REI, Patagonia, or any running/outdoor store.",
+      "decision": "No cotton. Choose quick-dry synthetic or merino blend.",
+      "notes": "This can be the warm-start layer under the long sleeve.",
+      "options": [
+        {
+          "name": "Patagonia Capilene Cool Daily Shirt - women's",
+          "url": "https://www.patagonia.com/product/womens-capilene-cool-daily-shirt/45220.html",
+          "why": "Soft, light, sun-friendly, dries fast."
+        },
+        {
+          "name": "REI Co-op Sahara T-shirt - women's",
+          "url": "https://www.rei.com/search?q=REI+Sahara+T-shirt+women",
+          "why": "Good value and easy to buy during the fitting trip."
+        }
+      ]
+    },
+    {
+      "id": "long-sleeve-shirt",
+      "category": "Clothing",
+      "item": "Long-sleeve quick-dry shirt",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear or carry",
+      "weightTarget": "4-7 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Try hooded sun shirts at REI; choose breathable, not clingy.",
+      "decision": "A sun hoodie is ideal because it covers arms/neck without sunscreen gymnastics.",
+      "notes": "Long sleeves matter even in July because sun and wind change quickly.",
+      "options": [
+        {
+          "name": "REI Co-op Sahara Shade Hoodie - women's",
+          "url": "https://www.rei.com/search?q=REI+Sahara+Shade+Hoodie+women",
+          "why": "Light, breathable sun protection and good value."
+        },
+        {
+          "name": "Patagonia Capilene Cool Daily Hoodie - women's",
+          "url": "https://www.patagonia.com/search/?q=women%20capilene%20cool%20daily%20hoody",
+          "why": "Soft, packable, more polished color options."
+        }
+      ]
+    },
+    {
+      "id": "socks",
+      "category": "Footwear",
+      "item": "Two pairs wool or synthetic hiking socks",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear one, carry one",
+      "weightTarget": "2-4 oz per pair",
+      "buyAtREI": true,
+      "whereToBuy": "Buy at least two pairs when buying shoes; test together.",
+      "decision": "Merino hiking socks are worth it. Bring two; change if wet.",
+      "notes": "No cotton socks.",
+      "options": [
+        {
+          "name": "Darn Tough Hiker Micro Crew Cushion - women's",
+          "url": "https://darntough.com/search?q=women%20hiker%20micro%20crew%20cushion",
+          "why": "Durable, blister-resistant merino blend."
+        },
+        {
+          "name": "Smartwool Classic Hike Light Cushion Crew - women's",
+          "url": "https://www.smartwool.com/en-us/search?q=women%20classic%20hike%20light%20cushion",
+          "why": "Comfortable, widely available, good with hiking shoes."
+        }
+      ]
+    },
+    {
+      "id": "underwear",
+      "category": "Clothing",
+      "item": "Two pairs wool or synthetic quick-dry underwear",
+      "required": true,
+      "source": "Firm memo for overnighter",
+      "packSection": "Wear one, carry one",
+      "weightTarget": "Minimal",
+      "buyAtREI": true,
+      "whereToBuy": "Buy quick-dry, seamless or low-friction styles; test before travel.",
+      "decision": "Bring a spare for day two. Avoid cotton.",
+      "notes": "Skip only if she is moved to day-hike-only.",
+      "options": [
+        {
+          "name": "ExOfficio Give-N-Go underwear - women's",
+          "url": "https://www.rei.com/search?q=ExOfficio+Give-N-Go+women+underwear",
+          "why": "Quick-dry travel classic."
+        },
+        {
+          "name": "Icebreaker Siren merino underwear - women's",
+          "url": "https://www.icebreaker.com/en-us/search?q=siren%20underwear",
+          "why": "Merino option for odor control and comfort."
+        }
+      ]
+    },
+    {
+      "id": "rain-jacket",
+      "category": "Weather",
+      "item": "Lightweight packable rain jacket",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "8-14 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Try with puffy underneath; sleeves must cover wrists when poles are in hand.",
+      "decision": "Non-negotiable. Alpine thunderstorms are common in July.",
+      "notes": "A cute water-resistant windbreaker is not enough.",
+      "options": [
+        {
+          "name": "Patagonia Torrentshell 3L Rain Jacket - women's",
+          "url": "https://www.patagonia.com/product/womens-torrentshell-3l-rain-jacket/85246.html",
+          "why": "Durable 3-layer shell, good value for real rain."
+        },
+        {
+          "name": "Outdoor Research Aspire II GORE-TEX Jacket - women's",
+          "url": "https://www.outdoorresearch.com/search?q=Aspire%20II%20Jacket%20women",
+          "why": "Premium breathable rain protection with excellent venting."
+        }
+      ]
+    },
+    {
+      "id": "rain-pants",
+      "category": "Weather",
+      "item": "Lightweight rain pants",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "6-12 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Buy full-zip or ankle-zip if possible so they can go over shoes.",
+      "decision": "Not glamorous, very useful if rain turns cold or wind-driven.",
+      "notes": "Keep near top of pack with rain jacket.",
+      "options": [
+        {
+          "name": "Marmot PreCip Eco Pants - women's",
+          "url": "https://www.rei.com/search?q=Marmot+PreCip+Eco+Pants+women",
+          "why": "Light, proven, affordable rain pant."
+        },
+        {
+          "name": "Outdoor Research Aspire Pants - women's",
+          "url": "https://www.outdoorresearch.com/search?q=Aspire%20Pants%20women",
+          "why": "More premium waterproof pant with better venting."
+        }
+      ]
+    },
+    {
+      "id": "thermals",
+      "category": "Warmth",
+      "item": "Mid-weight thermals, top and bottom",
+      "required": false,
+      "source": "Firm memo - optional for overnight",
+      "packSection": "Carry on hike",
+      "weightTarget": "8-14 oz set",
+      "buyAtREI": true,
+      "whereToBuy": "Buy lightweight/midweight base layers, not bulky winter thermals.",
+      "decision": "Bring if overnight assignment is confirmed; skip only for day hike.",
+      "notes": "Sleep layer and emergency warmth layer.",
+      "options": [
+        {
+          "name": "Smartwool Classic Thermal Merino base layers - women's",
+          "url": "https://www.smartwool.com/en-us/search?q=women%20classic%20thermal%20merino",
+          "why": "Warm, odor-resistant, excellent for sleeping in camp."
+        },
+        {
+          "name": "REI Co-op midweight base layers - women's",
+          "url": "https://www.rei.com/search?q=REI+midweight+base+layer+women",
+          "why": "Good value and easy REI pickup."
+        }
+      ]
+    },
+    {
+      "id": "sun-hat",
+      "category": "Sun",
+      "item": "Hat with brim",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Wear / carry",
+      "weightTarget": "Minimal",
+      "buyAtREI": true,
+      "whereToBuy": "Buy at REI; choose packable and secure in wind.",
+      "decision": "Brim beats baseball cap for ears/neck unless paired with buff.",
+      "notes": "Miami sun instincts help, but alpine UV is sharper.",
+      "options": [
+        {
+          "name": "Sunday Afternoons Ultra Adventure Hat",
+          "url": "https://sundayafternoons.com/products/ultra-adventure-hat",
+          "why": "Excellent sun coverage, light, packs well."
+        },
+        {
+          "name": "Outdoor Research Sombriolet Sun Hat",
+          "url": "https://www.outdoorresearch.com/search?q=Sombriolet%20Sun%20Hat",
+          "why": "Classic brimmed hiking hat with good coverage."
+        }
+      ]
+    },
+    {
+      "id": "buff",
+      "category": "Sun / Wind",
+      "item": "Neck gaiter or buff",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Minimal",
+      "buyAtREI": true,
+      "whereToBuy": "Buy one breathable UV buff.",
+      "decision": "Small item, huge usefulness: sun, wind, sweat, chilly morning.",
+      "notes": "Can also cover ears under helmet if guides allow.",
+      "options": [
+        {
+          "name": "BUFF CoolNet UV Neckwear",
+          "url": "https://www.rei.com/search?q=BUFF+CoolNet+UV+neckwear",
+          "why": "Light, sun-protective, dries fast."
+        },
+        {
+          "name": "Smartwool Merino Neck Gaiter",
+          "url": "https://www.smartwool.com/en-us/search?q=merino%20neck%20gaiter",
+          "why": "Warmer option for chilly camp or glacier morning."
+        }
+      ]
+    },
+    {
+      "id": "beanie",
+      "category": "Warmth",
+      "item": "Warm beanie or cap",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "1-3 oz",
+      "buyAtREI": true,
+      "whereToBuy": "Buy lightweight merino or fleece.",
+      "decision": "Tiny insurance for camp, wind, and cold starts.",
+      "notes": "Pack even if Miami brain says July equals hot.",
+      "options": [
+        {
+          "name": "Smartwool Merino beanie",
+          "url": "https://www.smartwool.com/en-us/search?q=merino%20beanie",
+          "why": "Warm, low bulk, odor-resistant."
+        },
+        {
+          "name": "Patagonia beanie",
+          "url": "https://www.patagonia.com/search/?q=beanie%20women",
+          "why": "Durable and useful for future cold travel."
+        }
+      ]
+    },
+    {
+      "id": "trash-bags",
+      "category": "Leave No Trace",
+      "item": "Extra large zip bags for trash and wet items",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Carry on hike",
+      "weightTarget": "Minimal",
+      "buyAtREI": false,
+      "whereToBuy": "Buy at Target/grocery before flying.",
+      "decision": "Bring several quart and gallon freezer bags.",
+      "notes": "Orange peels, wrappers, tissues, and half-eaten food all come back out.",
+      "options": [
+        {
+          "name": "Ziploc freezer bags - quart and gallon",
+          "url": "https://www.target.com/s?searchTerm=ziploc+freezer+bags",
+          "why": "Cheap, light, waterproof enough for trash and toiletries."
+        },
+        {
+          "name": "Sea to Summit Ultra-Sil Dry Bag",
+          "url": "https://www.rei.com/search?q=Sea+to+Summit+Ultra-Sil+Dry+Bag",
+          "why": "Reusable option for dry sleep layers or separating wet clothes."
+        }
+      ]
+    },
+    {
+      "id": "blister-kit",
+      "category": "Health",
+      "item": "Blister prevention and repair kit",
+      "required": true,
+      "source": "Planner addition",
+      "packSection": "Carry on hike",
+      "weightTarget": "Minimal",
+      "buyAtREI": true,
+      "whereToBuy": "Buy at REI plus pharmacy backup.",
+      "decision": "This is the beginner hiker's secret weapon.",
+      "notes": "Stop and treat hot spots immediately. Do not wait for a real blister.",
+      "options": [
+        {
+          "name": "Adventure Medical Kits Blister Medic",
+          "url": "https://www.rei.com/search?q=Adventure+Medical+Kits+Blister+Medic",
+          "why": "Compact all-in-one kit."
+        },
+        {
+          "name": "Compeed Advanced Blister Care",
+          "url": "https://www.compeedusa.com/",
+          "why": "Excellent pharmacy blister cushions for heels/toes."
+        }
+      ]
+    },
+    {
+      "id": "travel-adapter",
+      "category": "Travel",
+      "item": "European plug adapter and charging cables",
+      "required": true,
+      "source": "Planner addition",
+      "packSection": "Flight / hotel",
+      "weightTarget": "Minimal",
+      "buyAtREI": false,
+      "whereToBuy": "Order online before travel.",
+      "decision": "France, Switzerland, and Italy all need European-compatible charging. A universal adapter is easiest.",
+      "notes": "Bring USB-C and Lightning/Apple Watch cables as needed.",
+      "options": [
+        {
+          "name": "EPICKA Universal Travel Adapter",
+          "url": "https://www.epickatech.com/products/universal-travel-adapter",
+          "why": "One compact block for multiple countries and USB charging."
+        },
+        {
+          "name": "Ceptics Type C European adapter set",
+          "url": "https://www.ceptics.com/search?q=type%20c%20europe%20adapter",
+          "why": "Small, cheap backups for hotel rooms."
+        }
+      ]
+    },
+    {
+      "id": "hotel-clothes",
+      "category": "Hotel / Lake Como",
+      "item": "Clothes and shoes after the hike, reception, Lake Como, and flight home",
+      "required": true,
+      "source": "Firm memo",
+      "packSection": "Leave at hotel",
+      "weightTarget": "Not in hiking pack",
+      "buyAtREI": false,
+      "whereToBuy": "Use existing wardrobe unless she needs comfortable cobblestone sandals.",
+      "decision": "Do not carry these on the hike.",
+      "notes": "Pack as a separate hotel/lake capsule in the suitcase.",
+      "options": []
+    },
+    {
+      "id": "provided-camp-gear",
+      "category": "Provided",
+      "item": "Tent, sleeping bag, sleeping pad",
+      "required": true,
+      "source": "Firm memo - provided by guide company",
+      "packSection": "Provided by guides",
+      "weightTarget": "Do not carry unless guides instruct otherwise",
+      "buyAtREI": false,
+      "whereToBuy": "Do not buy.",
+      "decision": "Leave this category alone unless the firm updates the memo.",
+      "notes": "This is why her backpack can stay near 15 lb instead of backpacking-trip heavy.",
+      "options": []
+    },
+    {
+      "id": "provided-glacier-gear",
+      "category": "Provided",
+      "item": "Glacier boots, crampons, harness, helmet, glacier/mountaineering equipment",
+      "required": true,
+      "source": "Firm memo - provided by guides",
+      "packSection": "Provided by guides",
+      "weightTarget": "Do not buy or pack",
+      "buyAtREI": false,
+      "whereToBuy": "Do not buy. Attend Thursday 6 p.m. boot sizing at the hotel.",
+      "decision": "Show up for sizing; follow guide instructions.",
+      "notes": "Buying personal crampons or helmet would add complexity without helping.",
+      "options": []
+    }
+  ]
+}

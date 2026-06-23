@@ -1,0 +1,67 @@
+{
+  "strategy": "Vegetarian, salty, sturdy, and boring-on-purpose. The provided picnic lunch helps, but Vanessa should carry enough snacks that a non-vegetarian or small lunch does not ruin her day.",
+  "dailyTargets": [
+    "Carry 900-1400 snack calories for the hike day even if lunch is provided.",
+    "Include salty food, not only sweet bars.",
+    "Sip electrolytes during warm uphill sections and after camp arrival.",
+    "Eat before feeling hungry: small bites every 45-60 minutes."
+  ],
+  "askFirm": [
+    "Please confirm vegetarian picnic lunch for July 9 and any dinner/breakfast at camp.",
+    "Please confirm whether nuts are allowed in group meals/snacks.",
+    "Please confirm whether water refill is guaranteed at camp."
+  ],
+  "miamiPack": [
+    {
+      "item": "Kate's Real Food or Bobo's oat bars",
+      "why": "Dense, vegetarian, not candy-like, easy on a nervous stomach.",
+      "links": [
+        "https://katesrealfood.com/",
+        "https://eatbobos.com/"
+      ]
+    },
+    {
+      "item": "Justin's almond or peanut butter squeeze packs",
+      "why": "Compact protein/fat; good with a banana or bread from breakfast.",
+      "links": [
+        "https://www.justins.com/products/nut-butters/",
+        "https://www.rei.com/search?q=Justin%27s+nut+butter"
+      ]
+    },
+    {
+      "item": "Sahale or Trader Joe's nut mix",
+      "why": "Salty/sweet calories that fit in a hip belt pocket.",
+      "links": [
+        "https://www.sahalesnacks.com/",
+        "https://www.traderjoes.com/"
+      ]
+    },
+    {
+      "item": "Skratch, Nuun, LMNT, or Liquid I.V. electrolytes",
+      "why": "Helps in warm uphill hiking and post-hike recovery; choose a flavor she will actually drink.",
+      "links": [
+        "https://www.rei.com/search?q=electrolyte+drink+mix",
+        "https://www.target.com/s?searchTerm=electrolyte+packets"
+      ]
+    },
+    {
+      "item": "Ginger chews or peppermint",
+      "why": "Small comfort item for nerves, altitude-y feelings, or post-transfer nausea.",
+      "links": [
+        "https://www.rei.com/search?q=ginger+chews",
+        "https://www.target.com/s?searchTerm=ginger+chews"
+      ]
+    }
+  ],
+  "buyInChamonix": [
+    "Fresh bread, cheese, fruit, yogurt, and chocolate for hotel/recovery, not for carrying all day unless guides allow.",
+    "A salty bakery item for the morning if breakfast feels too light.",
+    "Extra water bottle or electrolyte tabs if weather forecast is hot."
+  ],
+  "avoid": [
+    "Chocolate-heavy snacks that melt into a paste.",
+    "Only high-fiber bars if she is not used to them.",
+    "Heavy glass jars, canned foods, or anything that leaks.",
+    "Fresh fruit peels on trail unless she will pack every bit out."
+  ]
+}

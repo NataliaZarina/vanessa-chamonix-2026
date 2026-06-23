@@ -1,0 +1,127 @@
+{
+  "tripName": "Vanessa's Chamonix 2026 Guide",
+  "timezone": "Europe/Paris",
+  "assumptionLabel": "Likely + TBC",
+  "coreAssumptions": [
+    "Vanessa is doing the July 9-10 overnight hike unless the firm changes her assignment.",
+    "The likely hiking terrain is Aiguilles Rouges / Lac Blanc style: steep, rocky, panoramic, and guided.",
+    "The Saturday glacier component is guided and the firm memo says boots, crampons, harness, helmet, and poles for that glacier portion are provided.",
+    "The suitcase stays at the Chamonix hotel during the overnight hike; the hiking pack carries only the overnight hiking kit."
+  ],
+  "bagStrategy": [
+    {
+      "bag": "Checked suitcase or carry-on roller",
+      "use": "Main trip wardrobe, closing reception outfit, Lake Como clothes, extra toiletries, travel shoes.",
+      "whereItGoes": "Hotel storage in Chamonix during the overnight hike."
+    },
+    {
+      "bag": "20-30 L hiking pack",
+      "use": "Everything Vanessa needs from the morning of July 9 until returning July 10: layers, rain gear, water, snacks, headlamp, documents, battery, spare socks/underwear.",
+      "whereItGoes": "On her back for the hike and overnight camp."
+    },
+    {
+      "bag": "Small plane personal item",
+      "use": "Passport, medications, one change of underwear, toothbrush, pashmina/light layer, chargers, compression socks, snacks.",
+      "whereItGoes": "Under-seat bag on flights and transfers."
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-07-05",
+      "location": "Miami to Geneva",
+      "plan": "Fly out from Miami. Wear compression socks and comfortable travel clothes. Keep hiking shoes or trail runners in the carry-on if they fit; never risk arriving without the one pair that has to be broken in.",
+      "bagMove": "Checked/carry-on suitcase plus small personal item. Hiking pack can be packed flat in suitcase or used as the carry-on if it fits airline limits.",
+      "vanessaShouldDo": [
+        "Hydrate before the airport and on the plane.",
+        "Avoid breaking in a new cute travel shoe on airport day.",
+        "Keep medications, passport, insurance card, and one hiking outfit layer in the personal item."
+      ],
+      "tbc": "Flight numbers, arrival time, transfer details."
+    },
+    {
+      "date": "2026-07-06",
+      "location": "Geneva",
+      "plan": "Arrival and recovery day. The goal is to reset sleep, eat real food, and do an easy 30-45 minute walk to loosen up after the flight.",
+      "bagMove": "All luggage stays with her. Keep hiking items grouped in packing cubes so the Chamonix repack is calm.",
+      "vanessaShouldDo": [
+        "Morning sunlight if possible.",
+        "Buy any easy European pharmacy items: blister pads, ibuprofen if she uses it safely, sunscreen, lip SPF.",
+        "Do not do a heroic workout; save legs for the hike."
+      ],
+      "tbc": "Hotel and Geneva dinner plans."
+    },
+    {
+      "date": "2026-07-07",
+      "location": "Geneva / transfer prep",
+      "plan": "Soft prep day. Walk, stretch calves, check weather, and make sure all hiking layers are physically in the same place.",
+      "bagMove": "Start separating 'hotel suitcase' from 'hike pack' mentally, but do not pack the hike pack fully until Chamonix weather is checked.",
+      "vanessaShouldDo": [
+        "Wear hiking socks and shoes for a real walk.",
+        "Charge the power bank.",
+        "Confirm vegetarian food needs with the firm or guides."
+      ],
+      "tbc": "Whether the group transfers to Chamonix this day or July 8."
+    },
+    {
+      "date": "2026-07-08",
+      "location": "Chamonix",
+      "plan": "Arrive in Chamonix and do the controlled repack. The goal is not to look outdoorsy; the goal is to be dry, warm, fueled, and light.",
+      "bagMove": "Suitcase becomes hotel-storage bag. Hiking pack becomes the only overnight bag.",
+      "vanessaShouldDo": [
+        "Lay every hiking item on the bed and check it against the packing page.",
+        "Fill water containers only on hike morning, not overnight.",
+        "Ask group leader for exact start time, route name, camp/refuge location, and whether luggage storage is handled by the hotel."
+      ],
+      "tbc": "Chamonix hotel name, luggage storage rules, route assignment."
+    },
+    {
+      "date": "2026-07-09",
+      "location": "Chamonix / hike begins",
+      "plan": "Overnight hike day. Likely steep, rocky alpine trail with big views and a social group pace. Start slow, keep poles short enough for uphill, snack before feeling depleted, and put rain gear where it can be reached without unpacking everything.",
+      "bagMove": "Suitcase stays at hotel. Hike pack goes with Vanessa.",
+      "vanessaShouldDo": [
+        "Eat breakfast even if nervous.",
+        "Start with sunscreen, sunglasses, hat, and full water.",
+        "Tell the guide early if feet rub, breathing feels strange, dizziness develops, or the pace is too high.",
+        "Thursday 6 p.m. boot sizing at hotel per memo if this is the glacier equipment handoff."
+      ],
+      "tbc": "Exact trailhead, whether they use Flégère/Index lift, camp/refuge location."
+    },
+    {
+      "date": "2026-07-10",
+      "location": "Hike return / glacier component",
+      "plan": "Second hike day and likely guided glacier experience. Glacier travel should feel controlled and instructional, not independent mountaineering. She should follow the guide exactly and not buy her own crampons, helmet, harness, mountaineering boots, or glacier poles.",
+      "bagMove": "Hike pack returns to hotel; sweaty items go into a dry bag or laundry cube before rejoining suitcase.",
+      "vanessaShouldDo": [
+        "Change socks before hot spots become blisters.",
+        "Keep puffy and rain shell accessible even if the valley is warm.",
+        "After return: shower, rehydrate, salt/carbs/protein, and feet-up recovery."
+      ],
+      "tbc": "Whether glacier component is on July 10 or a separate Saturday schedule."
+    },
+    {
+      "date": "2026-07-11",
+      "location": "Chamonix",
+      "plan": "Recovery and closing reception. This is the day for polished casual clothes, comfortable non-hiking shoes, and a little glow from having done the thing.",
+      "bagMove": "Suitcase fully back in use. Hiking items packed into a laundry cube or compression bag.",
+      "vanessaShouldDo": [
+        "Do a gentle walk, not a workout.",
+        "Air out hiking shoes and pack before packing for Lake Como.",
+        "Use blister care before dress shoes."
+      ],
+      "tbc": "Closing reception dress code and time."
+    },
+    {
+      "date": "2026-07-12",
+      "location": "Lake Como",
+      "plan": "Transition from alpine utility to lake-weekend ease. Keep the Lake Como capsule light: linen/cotton dresses, sandals that can handle cobblestones, swimsuit, light sweater, sunglasses.",
+      "bagMove": "Suitcase and personal item. Hiking pack can become a day bag if clean, otherwise fold it away.",
+      "vanessaShouldDo": [
+        "Keep one warm layer accessible; lake evenings can cool down.",
+        "Use sunscreen more than Miami instincts suggest: alpine/lake reflection is sneaky.",
+        "Protect tired feet from fashion-shoe punishment."
+      ],
+      "tbc": "Lake Como hotel, transfer route, exact return date."
+    }
+  ]
+}
