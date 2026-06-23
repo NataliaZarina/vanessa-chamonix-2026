@@ -1,11 +1,8 @@
 const ROUTES = [
-  { id: "today", label: "Today", icon: "compass" },
-  { id: "itinerary", label: "Itinerary", icon: "map" },
-  { id: "hike", label: "The Hike", icon: "mountain" },
+  { id: "today", label: "Homepage", icon: "compass" },
   { id: "packing", label: "Packing", icon: "check-square" },
   { id: "shop", label: "Shop", icon: "shopping-bag" },
   { id: "food", label: "Food", icon: "apple" },
-  { id: "training", label: "Training", icon: "activity" },
   { id: "magic", label: "Alps Magic", icon: "sparkles" },
   { id: "emergency", label: "Emergency", icon: "shield-alert" }
 ];
@@ -96,6 +93,10 @@ function badge(text, tone = "") {
   return `<span class="pill ${tone}">${escapeHtml(text)}</span>`;
 }
 
+function sourceBadge(label, tone = "blue") {
+  return `<span class="source-chip ${tone}">${escapeHtml(label)}</span>`;
+}
+
 function optionLinks(options) {
   if (!options?.length) return `<p class="muted">No purchase needed.</p>`;
   return `
@@ -123,38 +124,49 @@ function renderHero() {
         </div>
         <div>
           <p class="eyebrow">Chamonix, Geneva, Lake Como</p>
-          <h2>Hi Vanessa. Here is what you need to know.</h2>
-          <p>This is your calm field guide: what to buy, what to carry, what to leave at the hotel, how the hike probably unfolds, and why the Alps are worth the effort.</p>
+          <h2>Hi Vanessa. Here is the signal.</h2>
+          <p>You are going to Chamonix, one of the world capitals of mountaineering. Big terrain, real weather, serious guides, absurdly good views. This is going to be a great trip.</p>
         </div>
         <div class="action-row">
           <a class="primary-button" href="#packing" data-jump="packing">${icon("check-square")} Start packing</a>
-          <a class="secondary-button" href="#shop" data-jump="shop">${icon("shopping-bag")} Shop list</a>
+          <button class="secondary-button" type="button" data-home-target="home-plan">${icon("list-checks")} Read the plan</button>
         </div>
       </div>
       <span class="hero-credit">Image: Lac Blanc, Tiia Monto / Wikimedia Commons</span>
     </section>
-    <section class="section-band">
-      <div class="grid four">
-        <article class="card metric-card"><div class="card-inner">
-          <p class="eyebrow">Countdown</p>
-          <p class="metric-number">${cd.days}</p>
-          <p>${escapeHtml(cd.label)}</p>
-        </div></article>
-        <article class="card metric-card"><div class="card-inner">
-          <p class="eyebrow">Route Signal</p>
-          <p class="metric-number">2,352m</p>
-          <p>Official Lac Blanc high point from Chamonix route research.</p>
-        </div></article>
-        <article class="card metric-card"><div class="card-inner">
-          <p class="eyebrow">Main Risk</p>
-          <p class="metric-number">Fit</p>
-          <p>Shoes, pack, and pacing matter more than looking outdoorsy.</p>
-        </div></article>
-        <article class="card metric-card"><div class="card-inner">
-          <p class="eyebrow">Shopping Anchor</p>
-          <p class="metric-number">REI</p>
-          <p>Boca Raton is the fitting trip. Order online after fit is known.</p>
-        </div></article>
+    <section class="home-progress-shell no-print" aria-label="Homepage sections">
+      <div class="home-progress"><span class="home-progress-fill"></span></div>
+      <div class="home-jumps">
+        <button type="button" data-home-target="home-summary">Summary</button>
+        <button type="button" data-home-target="home-routes">Hikes</button>
+        <button type="button" data-home-target="home-plan">Plan</button>
+        <button type="button" data-home-target="home-packing">Packing</button>
+        <button type="button" data-home-target="home-safety">Safety</button>
+      </div>
+    </section>
+    <section class="section-band" id="home-summary">
+      <div class="brief-card">
+        <div>
+          <p class="eyebrow">Executive summary</p>
+          <h2>${cd.days} ${escapeHtml(cd.label)}. Enough time, if you move in order.</h2>
+        </div>
+        <div class="brief-grid">
+          <div>
+            <strong>What this is</strong>
+            <p>A guided overnight alpine hike with a large firm group. The firm memo says groups are about 20 hikers with local guide support.</p>
+            ${sourceBadge("Firm memo", "memo")}
+          </div>
+          <div>
+            <strong>What to respect</strong>
+            <p>Cold nights, sudden weather, rocky terrain, and pack fit. Not danger theater. Just real mountains.</p>
+            ${sourceBadge("Firm memo + planner read", "mixed")}
+          </div>
+          <div>
+            <strong>What wins</strong>
+            <p>Broken-in shoes, sodium plus water, a 15 lb-ish pack, slow pace, early foot care, and zero ego about group speed.</p>
+            ${sourceBadge("Planner recommendation", "planner")}
+          </div>
+        </div>
       </div>
     </section>
   `;
@@ -162,46 +174,117 @@ function renderHero() {
 
 function renderToday() {
   const { itinerary, questions, gear } = state.data;
-  const urgent = [
-    "Book the REI Boca Raton fitting trip for shoes, pack, rain shell, poles, socks, and blister kit.",
-    "Start wearing the hiking shoes immediately after purchase: errands, stairs, loaded walks.",
-    "Confirm vegetarian meals and the exact route/group assignment with the firm.",
-    "Separate suitcase items from hike-pack items before leaving Miami.",
-    "Download this guide, the memo, passport scan, insurance card, and hotel details for offline access."
-  ];
-  const confidence = [
-    "I know which bag stays at the hotel.",
-    "I know what is guide-provided and will not overbuy.",
-    "My shoes and socks have been tested together.",
-    "My rain jacket, puffy, headlamp, and water are easy to reach.",
-    "I will tell the guide early if I need help or the pace is too fast."
-  ];
   const store = gear.storePlan[0];
+  const routeOptions = [
+    {
+      name: "Likely hike 1: Lac Blanc from La Flegere",
+      source: "Official Chamonix route page",
+      stats: "7 km round trip. 500 m gain/loss. High point 2,352 m. Listed difficult/high-gradient.",
+      meaning: "This is the classic version: more climbing, more leg burn, more payoff. Think rocky steps, poles useful, slow steady pace.",
+      do: "Start slow, eat every 45-60 minutes, add electrolytes/salty snacks, and treat hot spots immediately."
+    },
+    {
+      name: "Likely hike 2: Lac Blanc from Index",
+      source: "Official Chamonix route page",
+      stats: "2.9 km. About 30 m gain/loss. High point 2,396 m. Listed medium, but lift/weather dependent.",
+      meaning: "Shorter on paper, still high alpine. The lift does a lot of the climbing; weather and trail surface still matter.",
+      do: "Do not under-pack layers because the distance looks short. Higher altitude can mean colder wind and sharper sun."
+    }
+  ];
+  const prepBlocks = [
+    {
+      label: "Week 1: Get informed + buy the hard-to-fake stuff",
+      dates: "Now through Jun 29",
+      items: [
+        "Read Alps Magic so the place feels legible, not random.",
+        "Understand the two likely hikes and the July 9-10 flow.",
+        "Go to REI Boca: shoes, pack fit, poles, rain shell, rain pants, socks, headlamp, blister kit.",
+        "Order battery pack, adapters, electrolytes, vegetarian snacks.",
+        "Do 3 walks: one easy, one stairs/incline, one loaded pack walk."
+      ]
+    },
+    {
+      label: "Week 2: Break in + test the system",
+      dates: "Jun 30 through Jul 5",
+      items: [
+        "Wear hike shoes daily. If they rub at home, they are wrong.",
+        "Do one 60-minute loaded walk with water and snacks.",
+        "Test socks, poles, pack straps, hydration, and rain shell access.",
+        "Ask the firm: route, group assignment, vegetarian meals, luggage storage, camp bathroom, boot sizing.",
+        "Pack the hiking kit into one cube before flying."
+      ]
+    },
+    {
+      label: "Travel week: protect sleep, feet, and margin",
+      dates: "Jul 5 through hike morning",
+      items: [
+        "Fly with medications, one hiking outfit layer, and critical docs in the personal item.",
+        "In Geneva: walk lightly, buy pharmacy backup, do not attempt a fitness transformation.",
+        "In Chamonix: suitcase stays at the hotel; hike pack carries only the overnight kit.",
+        "Attend Thursday 6 p.m. boot sizing if your subgroup is doing glacier gear.",
+        "On hike morning: breakfast, full water, sunscreen, hat, sunglasses, slow start."
+      ]
+    }
+  ];
+  const hikeDays = itinerary.days.filter((day) => ["2026-07-08", "2026-07-09", "2026-07-10"].includes(day.date));
+  const speakUp = [
+    "Foot rubbing. Do not wait for a blister.",
+    "Dizziness, severe headache, nausea, confusion, or unusual shortness of breath.",
+    "Feeling cold and unable to warm up.",
+    "Running low on water.",
+    "Any uncertainty about glacier gear instructions or boot fit."
+  ];
 
   return `
     ${renderHero()}
-    <section class="section-band">
+    <section class="section-band" id="home-routes">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">What matters now</p>
-          <h2>This weekend is the gear and fit weekend.</h2>
-          <p>You do not need to become a mountaineer. You need comfortable footwear, a light pack, a clear two-bag system, and enough confidence to choose the slow group without apology.</p>
+          <p class="eyebrow">What you are likely doing</p>
+          <h2>Probably one of two Lac Blanc-style hikes.</h2>
+          <p>Exact route is still TBC. The useful move: prepare for the harder version, then enjoy any easier version as upside.</p>
         </div>
         ${badge(itinerary.assumptionLabel, "warm")}
       </div>
       <div class="grid two">
-        <article class="card"><div class="card-inner">
-          <h3>Urgent to-dos</h3>
-          ${list(urgent)}
-        </div></article>
-        <article class="card"><div class="card-inner">
-          <h3>Confidence checklist</h3>
-          ${list(confidence)}
-        </div></article>
+        ${routeOptions.map((route) => `
+          <article class="card route-card"><div class="card-inner">
+            <div class="meta-row">${sourceBadge(route.source, "official")}</div>
+            <h3>${escapeHtml(route.name)}</h3>
+            <p><strong>Stats:</strong> ${escapeHtml(route.stats)}</p>
+            <p><strong>Translation:</strong> ${escapeHtml(route.meaning)}</p>
+            <p><strong>Do this:</strong> ${escapeHtml(route.do)}</p>
+          </div></article>
+        `).join("")}
+      </div>
+    </section>
+    <section class="section-band" id="home-plan">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Preparation plan</p>
+          <h2>Here is the whole plan. Do it in this order.</h2>
+          <p>You have a little over two weeks to hike day. That is not enough time to become a different athlete. It is enough time to become a prepared traveler.</p>
+        </div>
+      </div>
+      <div class="timeline">
+        ${prepBlocks.map((block) => `
+          <article class="card timeline-item">
+            <div>
+              <div class="timeline-date">${escapeHtml(block.dates)}</div>
+              <div class="timeline-location">${escapeHtml(block.label)}</div>
+            </div>
+            <div>${list(block.items)}</div>
+          </article>
+        `).join("")}
       </div>
     </section>
     <section class="section-band">
       <div class="grid two">
+        <article class="quote-panel">
+          <p class="eyebrow">The skinny</p>
+          <h3>This is serious terrain, not a survival test.</h3>
+          <p>Chamonix is famous because the mountains are huge, close, and alive with weather. Your job is simple: respect the system, follow the guide, stay warm, stay fueled, and speak up early.</p>
+        </article>
         <article class="card"><div class="card-inner">
           <p class="eyebrow">REI run</p>
           <h3>${escapeHtml(store.store)}</h3>
@@ -209,10 +292,77 @@ function renderToday() {
           <p>${escapeHtml(store.useFor)}</p>
           <a class="secondary-button" href="${escapeHtml(store.url)}" target="_blank" rel="noreferrer">${icon("map-pin")} Open store page</a>
         </div></article>
+      </div>
+    </section>
+    <section class="section-band" id="home-packing">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Packing skinny</p>
+          <h2>Here is what matters in the bag.</h2>
+          <p>It can be warm in town and cold at camp. You are near glaciers and high alpine terrain. The firm memo requires rain protection, warm layers, headlamp, water capacity, sun protection, documents/insurance, and overnight basics. I am adding blister care, electrolytes, zip bags, and a cleaner two-bag system because those are the things beginners wish they had handled earlier.</p>
+        </div>
+      </div>
+      <div class="grid three">
         <article class="card"><div class="card-inner">
-          <p class="eyebrow">Questions to send</p>
-          ${list(questions.slice(0, 5).map((q) => `${q.question} (${q.status})`))}
+          <div class="meta-row">${sourceBadge("Firm memo: required", "memo")}</div>
+          <h3>Non-negotiables</h3>
+          ${list(["Broken-in hiking footwear", "20-30 L pack", "2-3 L water capacity", "Rain jacket and rain pants", "Puffy jacket", "Headlamp", "Sunscreen, sunglasses, hat"])}
         </div></article>
+        <article class="card"><div class="card-inner">
+          <div class="meta-row">${sourceBadge("Firm memo: provided", "memo")}</div>
+          <h3>Do not buy this</h3>
+          ${list(gear.providedByGuides)}
+        </div></article>
+        <article class="card"><div class="card-inner">
+          <div class="meta-row">${sourceBadge("Planner recommendation", "planner")}</div>
+          <h3>Small things that save the day</h3>
+          ${list(["Blister kit in an outside pocket", "Electrolytes plus salty snacks", "Zip bags for trash/wet items", "Battery pack", "Dry spare socks"])}
+        </div></article>
+      </div>
+      <div class="action-row section-actions">
+        <a class="primary-button" href="#packing" data-jump="packing">${icon("check-square")} Open packing checklist</a>
+        <a class="secondary-button" href="#shop" data-jump="shop">${icon("shopping-bag")} Open shopping matrix</a>
+      </div>
+    </section>
+    <section class="section-band">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Hike-day flow</p>
+          <h2>Know what happens July 8-10.</h2>
+        </div>
+      </div>
+      <div class="timeline">
+        ${hikeDays.map((day) => `
+          <article class="card timeline-item">
+            <div>
+              <div class="timeline-date">${formatDate(day.date)}</div>
+              <div class="timeline-location">${escapeHtml(day.location)}</div>
+            </div>
+            <div>
+              <h3>${escapeHtml(day.plan)}</h3>
+              <p><strong>Bag move:</strong> ${escapeHtml(day.bagMove)}</p>
+              ${list(day.vanessaShouldDo)}
+              <p class="pill warm">${escapeHtml(day.tbc)}</p>
+            </div>
+          </article>
+        `).join("")}
+      </div>
+    </section>
+    <section class="section-band" id="home-safety">
+      <div class="grid two">
+        <article class="card"><div class="card-inner">
+          <h3>Speak up immediately</h3>
+          ${list(speakUp)}
+        </div></article>
+        <article class="card"><div class="card-inner">
+          <h3>Questions to send now</h3>
+          ${list(questions.slice(0, 6).map((q) => `${q.question} (${q.status})`))}
+        </div></article>
+      </div>
+    </section>
+    <section class="section-band">
+      <div class="calm-box">
+        <strong>Source key:</strong> Firm memo means the PDF explicitly says it. Official Chamonix means route/weather/trail information from Chamonix tourism pages. Planner recommendation means I am adding a beginner-friendly risk reducer.
       </div>
     </section>
   `;
@@ -364,6 +514,15 @@ function groupItems(items, predicate = () => true) {
   }, {});
 }
 
+function gearSourceLabel(item) {
+  if (item.category === "Provided") return sourceBadge("Firm memo: provided", "memo");
+  if (item.source?.includes("highly recommended")) return sourceBadge("Firm memo: highly recommended", "memo");
+  if (item.source?.includes("optional")) return sourceBadge("Firm memo: optional", "memo");
+  if (item.source?.includes("Firm memo")) return sourceBadge(item.required ? "Firm memo: required" : "Firm memo", "memo");
+  if (item.source?.includes("Planner")) return sourceBadge("Planner recommendation", "planner");
+  return sourceBadge(item.source || "Source noted", "mixed");
+}
+
 function renderPacking() {
   const { gear } = state.data;
   const groups = groupItems(gear.items);
@@ -391,6 +550,11 @@ function renderPacking() {
       <div class="note-box">
         <strong>Pack weight target:</strong> ${escapeHtml(gear.packWeightTargets.total)}. The campsite gear and glacier gear are provided, so you are packing layers, water, snacks, safety items, and tiny overnight basics.
       </div>
+      <div class="skinny-card">
+        <p class="eyebrow">Friend version</p>
+        <h3>Here is the skinny.</h3>
+        <p>It can get genuinely cold at night and near glacier terrain, even in July. The firm is providing the camping and glacier hardware, which is why your job is not to become a backpacker. Your job is to bring the personal layers and small systems that keep you warm, dry, fueled, blister-free, and calm.</p>
+      </div>
     </section>
     <section class="section-band">
       ${Object.entries(groups).map(([group, items]) => `
@@ -408,6 +572,7 @@ function renderPacking() {
                   <small>${escapeHtml(item.decision)}</small>
                   <small>${escapeHtml(item.notes)}</small>
                   <span class="meta-row">
+                    ${gearSourceLabel(item)}
                     ${item.required ? badge("Required", "green") : badge("Optional", "warm")}
                     ${badge(item.category, "blue")}
                     ${item.buyAtREI ? badge("Buy/try", "warm") : badge(item.options.length ? "Order/bring" : "No purchase", "green")}
@@ -653,7 +818,7 @@ function renderMagic() {
       <div>
         <p class="eyebrow">The Alps, from first principles</p>
         <h2>What you are really walking through.</h2>
-        <p>The magic is not only that the Alps are beautiful. It is that every beautiful thing has a reason: collision, ice, altitude, adaptation, and centuries of human curiosity.</p>
+        <p>Here is the useful version: continents collided, rock got shoved upward, glaciers carved the valleys, and Chamonix ended up with giant peaks sitting almost on top of town. Once you know that, the view stops being wallpaper and starts reading like evidence.</p>
       </div>
     </section>
     <section class="section-band">
@@ -801,6 +966,13 @@ function bindPageEvents() {
     });
   });
 
+  $$("[data-home-target]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const target = document.getElementById(button.dataset.homeTarget);
+      target?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
   $$("[data-check]").forEach((input) => {
     input.addEventListener("change", () => {
       state.checks[input.dataset.check] = input.checked;
@@ -815,6 +987,14 @@ function bindPageEvents() {
     saveChecks();
     render();
   });
+}
+
+function updateHomeProgress() {
+  const fill = $(".home-progress-fill");
+  if (!fill) return;
+  const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+  fill.style.width = `${pct}%`;
 }
 
 function render() {
@@ -835,6 +1015,7 @@ function render() {
   app.innerHTML = renderer();
   bindPageEvents();
   hydrateIcons();
+  updateHomeProgress();
 }
 
 async function init() {
@@ -869,5 +1050,7 @@ window.addEventListener("hashchange", () => {
     if (state.data) render();
   }
 });
+
+window.addEventListener("scroll", updateHomeProgress, { passive: true });
 
 init();

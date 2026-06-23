@@ -283,6 +283,37 @@ h3 {
   font-weight: 750;
 }
 
+.source-chip {
+  display: inline-flex;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 0.28rem 0.5rem;
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.source-chip.memo {
+  background: rgba(21, 74, 66, 0.1);
+  color: var(--larch);
+}
+
+.source-chip.official {
+  background: rgba(47, 127, 159, 0.12);
+  color: #1b5c7a;
+}
+
+.source-chip.planner {
+  background: rgba(217, 139, 99, 0.16);
+  color: #995934;
+}
+
+.source-chip.mixed {
+  background: rgba(138, 160, 94, 0.16);
+  color: #52682d;
+}
+
 .pill {
   border-color: var(--line);
   background: var(--paper);
@@ -338,6 +369,98 @@ h3 {
 .section-band {
   margin-top: clamp(1.1rem, 4vw, 2rem);
   padding: clamp(1rem, 4vw, 2rem) 0;
+}
+
+.section-band[id] {
+  scroll-margin-top: 8rem;
+}
+
+.home-progress-shell {
+  position: sticky;
+  top: 4.55rem;
+  z-index: 12;
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.92);
+  padding: 0.55rem;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 12px 34px rgba(41, 50, 56, 0.08);
+}
+
+.home-progress {
+  overflow: hidden;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: var(--mist);
+}
+
+.home-progress-fill {
+  display: block;
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--larch), var(--lake), var(--alpenglow));
+}
+
+.home-jumps {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  padding-top: 0.45rem;
+  scrollbar-width: none;
+}
+
+.home-jumps::-webkit-scrollbar {
+  display: none;
+}
+
+.home-jumps button {
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--larch);
+  padding: 0.44rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+.brief-card {
+  border-radius: var(--radius);
+  background: var(--larch);
+  color: var(--paper);
+  padding: clamp(1rem, 4vw, 2rem);
+  box-shadow: var(--shadow);
+}
+
+.brief-card h2,
+.brief-card p {
+  color: var(--paper);
+}
+
+.brief-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.brief-grid > div {
+  border: 1px solid rgba(255, 253, 248, 0.18);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.08);
+  padding: 1rem;
+}
+
+.brief-grid strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+}
+
+.brief-grid p {
+  color: rgba(255, 253, 248, 0.88);
 }
 
 .section-heading {
@@ -397,6 +520,32 @@ h3 {
   font-size: clamp(2rem, 6vw, 4rem);
   font-weight: 900;
   line-height: 0.92;
+}
+
+.route-card .card-inner {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.route-card p {
+  margin-bottom: 0;
+}
+
+.section-actions {
+  margin-top: 1rem;
+}
+
+.skinny-card {
+  margin-top: 1rem;
+  border: 1px solid rgba(217, 139, 99, 0.28);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.82);
+  padding: 1rem;
+  box-shadow: 0 12px 34px rgba(41, 50, 56, 0.06);
+}
+
+.skinny-card p:last-child {
+  margin-bottom: 0;
 }
 
 .soft-list {
@@ -837,6 +986,7 @@ h3 {
   .grid.three,
   .grid.four,
   .grid.two,
+  .brief-grid,
   .visual-gallery,
   .split-panel,
   .shop-row {
@@ -862,6 +1012,10 @@ h3 {
 
   .checklist-toolbar {
     top: 4.35rem;
+  }
+
+  .home-progress-shell {
+    top: 4rem;
   }
 
   .visual-card {
