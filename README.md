@@ -1,6 +1,6 @@
-# Vanessa Chamonix 2026 Guide
+# Chamonix 2026 Field Guide
 
-Mobile-first static guide for Vanessa's July 2026 Chamonix trip. The site is intentionally data-driven so the route, packing list, questions, and sources can be updated quickly as the firm confirms details.
+Mobile-first static guide for the July 2026 Chamonix trip. The site is intentionally data-driven so the route, packing list, questions, and sources can be updated quickly as the firm confirms details.
 
 ## Run Locally
 

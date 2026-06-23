@@ -1,9 +1,9 @@
 {
-  "tripName": "Vanessa's Chamonix 2026 Guide",
+  "tripName": "Your Chamonix 2026 Guide",
   "timezone": "Europe/Paris",
   "assumptionLabel": "Likely + TBC",
   "coreAssumptions": [
-    "Vanessa is doing the July 9-10 overnight hike unless the firm changes her assignment.",
+    "You are doing the July 9-10 overnight hike unless the firm changes your assignment.",
     "The likely hiking terrain is Aiguilles Rouges / Lac Blanc style: steep, rocky, panoramic, and guided.",
     "The Saturday glacier component is guided and the firm memo says boots, crampons, harness, helmet, and poles for that glacier portion are provided.",
     "The suitcase stays at the Chamonix hotel during the overnight hike; the hiking pack carries only the overnight hiking kit."
@@ -16,8 +16,8 @@
     },
     {
       "bag": "20-30 L hiking pack",
-      "use": "Everything Vanessa needs from the morning of July 9 until returning July 10: layers, rain gear, water, snacks, headlamp, documents, battery, spare socks/underwear.",
-      "whereItGoes": "On her back for the hike and overnight camp."
+      "use": "Everything you need from the morning of July 9 until returning July 10: layers, rain gear, water, snacks, headlamp, documents, battery, spare socks/underwear.",
+      "whereItGoes": "On your back for the hike and overnight camp."
     },
     {
       "bag": "Small plane personal item",
@@ -42,10 +42,10 @@
       "date": "2026-07-06",
       "location": "Geneva",
       "plan": "Arrival and recovery day. The goal is to reset sleep, eat real food, and do an easy 30-45 minute walk to loosen up after the flight.",
-      "bagMove": "All luggage stays with her. Keep hiking items grouped in packing cubes so the Chamonix repack is calm.",
+      "bagMove": "All luggage stays with you. Keep hiking items grouped in packing cubes so the Chamonix repack is calm.",
       "vanessaShouldDo": [
         "Morning sunlight if possible.",
-        "Buy any easy European pharmacy items: blister pads, ibuprofen if she uses it safely, sunscreen, lip SPF.",
+        "Buy any easy European pharmacy items: blister pads, ibuprofen if you use it safely, sunscreen, lip SPF.",
         "Do not do a heroic workout; save legs for the hike."
       ],
       "tbc": "Hotel and Geneva dinner plans."
@@ -78,7 +78,7 @@
       "date": "2026-07-09",
       "location": "Chamonix / hike begins",
       "plan": "Overnight hike day. Likely steep, rocky alpine trail with big views and a social group pace. Start slow, keep poles short enough for uphill, snack before feeling depleted, and put rain gear where it can be reached without unpacking everything.",
-      "bagMove": "Suitcase stays at hotel. Hike pack goes with Vanessa.",
+      "bagMove": "Suitcase stays at hotel. Hike pack goes with you.",
       "vanessaShouldDo": [
         "Eat breakfast even if nervous.",
         "Start with sunscreen, sunglasses, hat, and full water.",
@@ -90,7 +90,7 @@
     {
       "date": "2026-07-10",
       "location": "Hike return / glacier component",
-      "plan": "Second hike day and likely guided glacier experience. Glacier travel should feel controlled and instructional, not independent mountaineering. She should follow the guide exactly and not buy her own crampons, helmet, harness, mountaineering boots, or glacier poles.",
+      "plan": "Second hike day and likely guided glacier experience. Glacier travel should feel controlled and instructional, not independent mountaineering. Follow the guide exactly and do not buy your own crampons, helmet, harness, mountaineering boots, or glacier poles.",
       "bagMove": "Hike pack returns to hotel; sweaty items go into a dry bag or laundry cube before rejoining suitcase.",
       "vanessaShouldDo": [
         "Change socks before hot spots become blisters.",

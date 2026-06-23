@@ -467,6 +467,136 @@ h3 {
   box-shadow: var(--shadow);
 }
 
+.visual-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.visual-card {
+  position: relative;
+  min-height: 25rem;
+  overflow: hidden;
+  margin: 0;
+  border-radius: var(--radius);
+  background: var(--granite);
+  box-shadow: var(--shadow);
+}
+
+.visual-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.visual-card::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 23, 28, 0.1) 0%, rgba(7, 23, 28, 0.24) 42%, rgba(7, 23, 28, 0.82) 100%);
+  content: "";
+}
+
+.visual-card figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem;
+  color: var(--paper);
+}
+
+.visual-card span,
+.visual-card small {
+  color: rgba(255, 253, 248, 0.78);
+  font-size: 0.68rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.visual-card strong {
+  font-size: 1.25rem;
+  line-height: 1.1;
+}
+
+.visual-card p {
+  margin-bottom: 0;
+  color: rgba(255, 253, 248, 0.9);
+  font-size: 0.88rem;
+}
+
+.alps-diagram {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1fr;
+  align-items: center;
+  min-height: 18rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(180deg, rgba(216, 237, 242, 0.7), rgba(255, 253, 248, 0.86)),
+    linear-gradient(90deg, rgba(217, 139, 99, 0.18), transparent 50%, rgba(47, 127, 159, 0.18));
+  box-shadow: var(--shadow);
+}
+
+.plate {
+  z-index: 2;
+  margin: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.82);
+  padding: 0.85rem;
+  color: var(--larch);
+  font-size: 0.82rem;
+  font-weight: 850;
+  text-align: center;
+}
+
+.plate-left::after,
+.plate-right::before {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--alpenglow);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.plate-left::after {
+  content: ">";
+}
+
+.plate-right::before {
+  content: "<";
+}
+
+.ridge-shape {
+  align-self: end;
+  height: 12rem;
+  margin-bottom: 1.6rem;
+  clip-path: polygon(0 100%, 9% 64%, 20% 76%, 32% 28%, 43% 68%, 56% 10%, 69% 66%, 81% 36%, 100% 100%);
+  background: linear-gradient(135deg, var(--larch), var(--lake) 56%, var(--alpenglow));
+}
+
+.ice-line {
+  position: absolute;
+  left: 50%;
+  bottom: 1rem;
+  z-index: 3;
+  transform: translateX(-50%);
+  border-top: 3px solid rgba(47, 127, 159, 0.5);
+  background: rgba(255, 253, 248, 0.76);
+  border-radius: 999px;
+  color: var(--lake);
+  padding: 0.35rem 0.75rem 0.2rem;
+  font-size: 0.78rem;
+  font-weight: 850;
+  text-align: center;
+  white-space: nowrap;
+}
+
 .route-stat {
   display: grid;
   gap: 0.2rem;
@@ -707,6 +837,7 @@ h3 {
   .grid.three,
   .grid.four,
   .grid.two,
+  .visual-gallery,
   .split-panel,
   .shop-row {
     grid-template-columns: 1fr;
@@ -731,6 +862,21 @@ h3 {
 
   .checklist-toolbar {
     top: 4.35rem;
+  }
+
+  .visual-card {
+    min-height: 24rem;
+  }
+
+  .alps-diagram {
+    grid-template-columns: 1fr;
+    min-height: 21rem;
+    padding-bottom: 2rem;
+  }
+
+  .ridge-shape {
+    height: 8rem;
+    margin: 0 1rem 2.4rem;
   }
 }
 

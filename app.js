@@ -123,8 +123,8 @@ function renderHero() {
         </div>
         <div>
           <p class="eyebrow">Chamonix, Geneva, Lake Como</p>
-          <h2>Serious enough to respect. Completely manageable with the plan.</h2>
-          <p>This guide is the calm friend in Vanessa's pocket: what to buy, what to carry, what to leave at the hotel, how the hike probably unfolds, and why the Alps are worth the effort.</p>
+          <h2>Hi Vanessa. Here is what you need to know.</h2>
+          <p>This is your calm field guide: what to buy, what to carry, what to leave at the hotel, how the hike probably unfolds, and why the Alps are worth the effort.</p>
         </div>
         <div class="action-row">
           <a class="primary-button" href="#packing" data-jump="packing">${icon("check-square")} Start packing</a>
@@ -185,7 +185,7 @@ function renderToday() {
         <div>
           <p class="eyebrow">What matters now</p>
           <h2>This weekend is the gear and fit weekend.</h2>
-          <p>Vanessa does not need to become a mountaineer. She needs comfortable footwear, a light pack, a clear two-bag system, and enough confidence to choose the slow group without apology.</p>
+          <p>You do not need to become a mountaineer. You need comfortable footwear, a light pack, a clear two-bag system, and enough confidence to choose the slow group without apology.</p>
         </div>
         ${badge(itinerary.assumptionLabel, "warm")}
       </div>
@@ -278,7 +278,7 @@ function renderHike() {
   const playByPlay = [
     {
       title: "The morning",
-      body: "Expect bustle: many hikers, group leaders, water filling, sunscreen, bathrooms, and everyone pretending they are less nervous than they are. Vanessa should eat breakfast, start slow, and not chase the competitive people."
+      body: "Expect bustle: many hikers, group leaders, water filling, sunscreen, bathrooms, and everyone pretending they are less nervous than they are. Eat breakfast, start slow, and do not chase the competitive people."
     },
     {
       title: "The climb",
@@ -314,7 +314,7 @@ function renderHike() {
       <div>
         <p class="eyebrow">Likely + TBC route briefing</p>
         <h2>What it will probably feel like.</h2>
-        <p>This is not a technical mountaineering trip for Vanessa, but it is a real alpine hike. The right mindset is calm respect: follow the guide, move steadily, and protect feet, warmth, water, and morale.</p>
+        <p>This is not a technical mountaineering trip, but it is a real alpine hike. The right mindset is calm respect: follow the guide, move steadily, and protect feet, warmth, water, and morale.</p>
         <div class="badge-row">
           ${badge("Beginner-friendly explanation", "green")}
           ${badge("Not route-final", "warm")}
@@ -389,7 +389,7 @@ function renderPacking() {
         <button class="secondary-button" type="button" id="resetPacking">${icon("rotate-ccw")} Reset</button>
       </div>
       <div class="note-box">
-        <strong>Pack weight target:</strong> ${escapeHtml(gear.packWeightTargets.total)}. The campsite gear and glacier gear are provided, so Vanessa is packing layers, water, snacks, safety items, and tiny overnight basics.
+        <strong>Pack weight target:</strong> ${escapeHtml(gear.packWeightTargets.total)}. The campsite gear and glacier gear are provided, so you are packing layers, water, snacks, safety items, and tiny overnight basics.
       </div>
     </section>
     <section class="section-band">
@@ -542,7 +542,7 @@ function renderTraining() {
     ["Jul 2", "Foot care day", "Trim nails, treat hot spots, test blister kit, no pedicure choices that create tender skin."],
     ["Jul 3", "Light movement", "30-45 minute walk, gentle stretch. Pack hike items into one cube."],
     ["Jul 4", "Taper", "No hero workout. Sleep, hydrate, charge battery pack, print/save key docs."],
-    ["Jul 5", "Fly", "Compression socks, water, short airport walks, no alcohol-heavy travel day if she can avoid it."]
+    ["Jul 5", "Fly", "Compression socks, water, short airport walks, no alcohol-heavy travel day if you can avoid it."]
   ];
 
   return `
@@ -590,6 +590,36 @@ function renderTraining() {
 }
 
 function renderMagic() {
+  const visuals = [
+    {
+      image: "assets/lac-blanc-2000.jpg",
+      title: "Lac Blanc",
+      label: "Likely bucket-list view",
+      text: "This is the balcony feeling: blue water, broken granite, and Mont Blanc across the valley.",
+      credit: "Tiia Monto / Wikimedia Commons"
+    },
+    {
+      image: "assets/flegere-view-1800.jpg",
+      title: "La Flegere side",
+      label: "Where the valley opens",
+      text: "From this side, you read Chamonix like a map: town below, glaciers opposite, high trails underfoot.",
+      credit: "Ximonic / Wikimedia Commons"
+    },
+    {
+      image: "assets/mont-blanc-glacier-1800.jpg",
+      title: "Ice and Mont Blanc",
+      label: "The glacier story",
+      text: "Glaciers are not just white scenery. They are moving ice that carved the valley and still shapes the route decisions.",
+      credit: "Ximonic / Wikimedia Commons"
+    },
+    {
+      image: "assets/mer-de-glace-1800.jpg",
+      title: "Mer de Glace",
+      label: "The famous ice river",
+      text: "Chamonix became mythic because ice, granite, and human curiosity all meet at an unusually dramatic scale.",
+      credit: "Wikimedia Commons"
+    }
+  ];
   const chapters = [
     {
       title: "Why the Alps had to rise",
@@ -601,7 +631,7 @@ function renderMagic() {
     },
     {
       title: "Why Lac Blanc is a bucket-list view",
-      text: "If Vanessa reaches the Aiguilles Rouges side, she is standing on the balcony opposite Mont Blanc. The lake and rocky basin frame the white massif across the valley, which is why hikers all over the world put this route on their Chamonix list."
+      text: "If your route reaches the Aiguilles Rouges side, you are standing on the balcony opposite Mont Blanc. The lake and rocky basin frame the white massif across the valley, which is why hikers all over the world put this route on their Chamonix list."
     },
     {
       title: "Why guides matter here",
@@ -622,8 +652,37 @@ function renderMagic() {
       <div class="image-panel" role="img" aria-label="Mer de Glace glacier near Chamonix"></div>
       <div>
         <p class="eyebrow">The Alps, from first principles</p>
-        <h2>What she is really walking through.</h2>
+        <h2>What you are really walking through.</h2>
         <p>The magic is not only that the Alps are beautiful. It is that every beautiful thing has a reason: collision, ice, altitude, adaptation, and centuries of human curiosity.</p>
+      </div>
+    </section>
+    <section class="section-band">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Visual field notes</p>
+          <h2>Four things to look for with your own eyes.</h2>
+        </div>
+      </div>
+      <div class="visual-gallery">
+        ${visuals.map((visual) => `
+          <figure class="visual-card">
+            <img src="${escapeHtml(visual.image)}" alt="${escapeHtml(visual.title)}">
+            <figcaption>
+              <span>${escapeHtml(visual.label)}</span>
+              <strong>${escapeHtml(visual.title)}</strong>
+              <p>${escapeHtml(visual.text)}</p>
+              <small>Image: ${escapeHtml(visual.credit)}</small>
+            </figcaption>
+          </figure>
+        `).join("")}
+      </div>
+    </section>
+    <section class="section-band">
+      <div class="alps-diagram" aria-label="Simple visual explanation of how the Alps formed">
+        <div class="plate plate-left">Africa presses north</div>
+        <div class="ridge-shape"></div>
+        <div class="plate plate-right">Europe resists</div>
+        <div class="ice-line">Ice later carves the valleys</div>
       </div>
     </section>
     <section class="section-band">
