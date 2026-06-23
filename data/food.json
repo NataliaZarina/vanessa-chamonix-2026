@@ -1,8 +1,8 @@
 {
-  "strategy": "Vegetarian, salty, sturdy, and boring-on-purpose. The provided picnic lunch helps, but you should carry enough snacks that a non-vegetarian or small lunch does not derail your day.",
+  "strategy": "Vegetarian, salty, sturdy, and boring-on-purpose. The provided picnic lunch helps. Carry enough snacks to cover a meat-heavy or too-small lunch.",
   "dailyTargets": [
     "Carry 900-1400 snack calories for the hike day even if lunch is provided.",
-    "Include salty food, not only sweet bars.",
+    "Include salty food alongside sweet bars.",
     "Sip electrolytes during warm uphill sections and after camp arrival.",
     "Eat before feeling hungry: small bites every 45-60 minutes."
   ],
@@ -14,7 +14,7 @@
   "miamiPack": [
     {
       "item": "Kate's Real Food or Bobo's oat bars",
-      "why": "Dense, vegetarian, not candy-like, easy on a nervous stomach.",
+      "why": "Dense, vegetarian, and easy on a nervous stomach.",
       "links": [
         "https://katesrealfood.com/",
         "https://eatbobos.com/"
@@ -38,7 +38,7 @@
     },
     {
       "item": "Skratch, Nuun, LMNT, or Liquid I.V. electrolytes",
-      "why": "Helps in warm uphill hiking and post-hike recovery; choose a flavor you will actually drink.",
+      "why": "Helps in warm uphill hiking and post-hike recovery; choose a flavor you will drink.",
       "links": [
         "https://www.rei.com/search?q=electrolyte+drink+mix",
         "https://www.target.com/s?searchTerm=electrolyte+packets"
@@ -54,14 +54,14 @@
     }
   ],
   "buyInChamonix": [
-    "Fresh bread, cheese, fruit, yogurt, and chocolate for hotel/recovery, not for carrying all day unless guides allow.",
+    "Fresh bread, cheese, fruit, yogurt, and chocolate for hotel/recovery. Carry fresh food only if guides allow it.",
     "A salty bakery item for the morning if breakfast feels too light.",
     "Extra water bottle or electrolyte tabs if weather forecast is hot."
   ],
   "avoid": [
     "Chocolate-heavy snacks that melt into a paste.",
-    "Only high-fiber bars if you are not used to them.",
+    "Untested high-fiber bars.",
     "Heavy glass jars, canned foods, or anything that leaks.",
-    "Fresh fruit peels on trail unless you will pack every bit out."
+    "Fresh fruit peels on trail unless every bit comes back out with you."
   ]
 }

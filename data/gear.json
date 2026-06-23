@@ -39,11 +39,11 @@
       "required": true,
       "source": "Firm memo",
       "packSection": "Wear on hike",
-      "weightTarget": "On feet, not counted in pack",
+      "weightTarget": "Worn on feet; pack weight unaffected",
       "buyAtREI": true,
       "whereToBuy": "Try in person at REI Boca Raton. Walk ramps/stairs in store, then wear daily before flying.",
       "decision": "For a first alpine hike, choose the shoe that is comfortable immediately with hiking socks. Waterproof mid boots are reassuring; trail runners are lighter if ankles feel stable.",
-      "notes": "Do not save these for the trip. Break them in with loaded walks before July 5.",
+      "notes": "Wear these before the trip. Break them in with loaded walks before July 5.",
       "options": [
         {
           "name": "Salomon X Ultra 5 Mid GORE-TEX - women's",
@@ -68,7 +68,7 @@
       "buyAtREI": true,
       "whereToBuy": "Fit in person with 10-15 lb of store weight. Hip belt should carry weight without bruising.",
       "decision": "Choose 24-28 L for the overnight. A real hip belt is worth it.",
-      "notes": "Easy hike memo says about 20 L or less; hard hike up to 30 L. The overnighter needs room for layers but not camping gear.",
+      "notes": "Easy hike memo says about 20 L or less; hard hike up to 30 L. The overnighter needs room for layers; camping gear is provided.",
       "options": [
         {
           "name": "Osprey Tempest 24 Women's Pack",
@@ -93,7 +93,7 @@
       "buyAtREI": true,
       "whereToBuy": "Buy in person if possible so staff can show height adjustment.",
       "decision": "Worth buying. They turn steep descents into a controlled walk and save knees.",
-      "notes": "Guide-provided glacier poles do not replace hiking poles unless the firm explicitly says so.",
+      "notes": "Use your hiking poles unless the firm says glacier poles cover the hike too.",
       "options": [
         {
           "name": "Black Diamond Trail Back Trekking Poles",
@@ -181,7 +181,7 @@
       "weightTarget": "Minimal",
       "buyAtREI": false,
       "whereToBuy": "Use from home; pack in quart or gallon freezer bag.",
-      "decision": "Bring a small folded amount, not a roll.",
+      "decision": "Bring a small folded amount.",
       "notes": "Pack out used paper if no proper toilet/trash option is available.",
       "options": []
     },
@@ -246,7 +246,7 @@
       "buyAtREI": false,
       "whereToBuy": "Bring from home.",
       "decision": "Carry originals/essentials in a small waterproof pouch; keep digital copies offline.",
-      "notes": "Passport may be safer locked at hotel if guides confirm it is not needed. Until confirmed, carry it protected.",
+      "notes": "Passport may be safer locked at hotel if guides approve hotel storage. Until confirmed, carry it protected.",
       "options": []
     },
     {
@@ -260,7 +260,7 @@
       "buyAtREI": true,
       "whereToBuy": "Buy only if sleep comfort matters; otherwise use packed puffy in a shirt.",
       "decision": "Optional comfort item. Worth it for anxious sleepers if it stays tiny.",
-      "notes": "Do not bring a normal travel pillow.",
+      "notes": "Leave the normal travel pillow at the hotel.",
       "options": [
         {
           "name": "Sea to Summit Aeros Ultralight Pillow",
@@ -309,7 +309,7 @@
       "weightTarget": "8-13 oz",
       "buyAtREI": true,
       "whereToBuy": "Try at REI with rain shell over it. It must compress small.",
-      "decision": "This is the emergency warmth layer, not a fashion extra.",
+      "decision": "This is the emergency warmth layer.",
       "notes": "Synthetic handles damp better; down is lighter. Either is fine if packable.",
       "options": [
         {
@@ -383,7 +383,7 @@
       "packSection": "Wear or carry",
       "weightTarget": "4-7 oz",
       "buyAtREI": true,
-      "whereToBuy": "Try hooded sun shirts at REI; choose breathable, not clingy.",
+      "whereToBuy": "Try hooded sun shirts at REI; choose breathable with easy movement.",
       "decision": "A sun hoodie is ideal because it covers arms/neck without sunscreen gymnastics.",
       "notes": "Long sleeves matter even in July because sun and wind change quickly.",
       "options": [
@@ -460,7 +460,7 @@
       "buyAtREI": true,
       "whereToBuy": "Try with puffy underneath; sleeves must cover wrists when poles are in hand.",
       "decision": "Non-negotiable. Alpine thunderstorms are common in July.",
-      "notes": "A cute water-resistant windbreaker is not enough.",
+      "notes": "A cute water-resistant windbreaker will fail in alpine rain.",
       "options": [
         {
           "name": "Patagonia Torrentshell 3L Rain Jacket - women's",
@@ -484,7 +484,7 @@
       "weightTarget": "6-12 oz",
       "buyAtREI": true,
       "whereToBuy": "Buy full-zip or ankle-zip if possible so they can go over shoes.",
-      "decision": "Not glamorous, very useful if rain turns cold or wind-driven.",
+      "decision": "Unglamorous and very useful if rain turns cold or wind-driven.",
       "notes": "Keep near top of pack with rain jacket.",
       "options": [
         {
@@ -508,7 +508,7 @@
       "packSection": "Carry on hike",
       "weightTarget": "8-14 oz set",
       "buyAtREI": true,
-      "whereToBuy": "Buy lightweight/midweight base layers, not bulky winter thermals.",
+      "whereToBuy": "Buy lightweight/midweight base layers.",
       "decision": "Bring if overnight assignment is confirmed; skip only for day hike.",
       "notes": "Sleep layer and emergency warmth layer.",
       "options": [
@@ -535,7 +535,7 @@
       "buyAtREI": true,
       "whereToBuy": "Buy at REI; choose packable and secure in wind.",
       "decision": "Brim beats baseball cap for ears/neck unless paired with buff.",
-      "notes": "Miami sun instincts help, but alpine UV is sharper.",
+      "notes": "Miami sun instincts help, and alpine UV is sharper.",
       "options": [
         {
           "name": "Sunday Afternoons Ultra Adventure Hat",
@@ -635,7 +635,7 @@
       "buyAtREI": true,
       "whereToBuy": "Buy at REI plus pharmacy backup.",
       "decision": "This is the beginner hiker's secret weapon.",
-      "notes": "Stop and treat hot spots immediately. Do not wait for a real blister.",
+      "notes": "Stop and treat hot spots immediately, before they become real blisters.",
       "options": [
         {
           "name": "Adventure Medical Kits Blister Medic",
@@ -681,10 +681,10 @@
       "required": true,
       "source": "Firm memo",
       "packSection": "Leave at hotel",
-      "weightTarget": "Not in hiking pack",
+      "weightTarget": "Hotel suitcase",
       "buyAtREI": false,
       "whereToBuy": "Use your existing wardrobe unless you need comfortable cobblestone sandals.",
-      "decision": "Do not carry these on the hike.",
+      "decision": "Leave these at the hotel.",
       "notes": "Pack as a separate hotel/lake capsule in the suitcase.",
       "options": []
     },
@@ -695,9 +695,9 @@
       "required": true,
       "source": "Firm memo - provided by guide company",
       "packSection": "Provided by guides",
-      "weightTarget": "Do not carry unless guides instruct otherwise",
+      "weightTarget": "Carry only if guides instruct otherwise",
       "buyAtREI": false,
-      "whereToBuy": "Do not buy.",
+      "whereToBuy": "Guide-provided.",
       "decision": "Leave this category alone unless the firm updates the memo.",
       "notes": "This is why your backpack can stay near 15 lb instead of backpacking-trip heavy.",
       "options": []
@@ -709,9 +709,9 @@
       "required": true,
       "source": "Firm memo - provided by guides",
       "packSection": "Provided by guides",
-      "weightTarget": "Do not buy or pack",
+      "weightTarget": "Guide-provided",
       "buyAtREI": false,
-      "whereToBuy": "Do not buy. Attend Thursday 6 p.m. boot sizing at the hotel.",
+      "whereToBuy": "Guide-provided. Attend Thursday 6 p.m. boot sizing at the hotel.",
       "decision": "Show up for sizing; follow guide instructions.",
       "notes": "Buying personal crampons or helmet would add complexity without helping.",
       "options": []

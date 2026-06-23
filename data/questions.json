@@ -6,7 +6,7 @@
   },
   {
     "question": "What is the exact route name and trailhead for July 9?",
-    "whyItMatters": "Lac Blanc from Flégère is 7 km with 500 m gain; Index is shorter but lift-dependent; other routes may change the difficulty profile.",
+    "whyItMatters": "Lac Blanc from Flégère is 7 km with 500 m gain; Index is shorter and lift-dependent; other routes may change the difficulty profile.",
     "status": "TBC"
   },
   {
@@ -16,7 +16,7 @@
   },
   {
     "question": "Is vegetarian lunch guaranteed, and will there be vegetarian dinner/breakfast at camp?",
-    "whyItMatters": "The memo says picnic lunch is provided, but you should not depend on salami/jerky-style snack defaults.",
+    "whyItMatters": "The memo says picnic lunch is provided. Confirm the vegetarian version now.",
     "status": "Ask now"
   },
   {
@@ -26,7 +26,7 @@
   },
   {
     "question": "Does the Thursday 6 p.m. boot sizing apply to your subgroup?",
-    "whyItMatters": "The memo says glacier boots/crampons/harness/helmet are guide-provided, but missing sizing would create avoidable stress.",
+    "whyItMatters": "The memo says glacier boots/crampons/harness/helmet are guide-provided. Missing sizing would create avoidable stress.",
     "status": "Confirm"
   },
   {

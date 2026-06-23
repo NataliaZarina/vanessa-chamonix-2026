@@ -158,7 +158,7 @@ function renderHero() {
           </div>
           <div>
             <strong>What to respect</strong>
-            <p>Cold nights, sudden weather, rocky terrain, and pack fit. Not danger theater. Just real mountains.</p>
+            <p>Cold nights, fast weather, rocky ground, and pack fit. Real mountains. Respect them and the trip gets simpler.</p>
             ${sourceBadge("Firm memo + planner read", "mixed")}
           </div>
           <div>
@@ -186,9 +186,9 @@ function renderToday() {
     {
       name: "Likely hike 2: Lac Blanc from Index",
       source: "Official Chamonix route page",
-      stats: "2.9 km. About 30 m gain/loss. High point 2,396 m. Listed medium, but lift/weather dependent.",
+      stats: "2.9 km. About 30 m gain/loss. High point 2,396 m. Listed medium; lift/weather dependent.",
       meaning: "Shorter on paper, still high alpine. The lift does a lot of the climbing; weather and trail surface still matter.",
-      do: "Do not under-pack layers because the distance looks short. Higher altitude can mean colder wind and sharper sun."
+      do: "Pack the layers even if the distance looks short. Higher altitude can mean colder wind and sharper sun."
     }
   ];
   const prepBlocks = [
@@ -196,7 +196,7 @@ function renderToday() {
       label: "Week 1: Get informed + buy the hard-to-fake stuff",
       dates: "Now through Jun 29",
       items: [
-        "Read Alps Magic so the place feels legible, not random.",
+        "Read Alps Magic so the place makes sense before you get there.",
         "Understand the two likely hikes and the July 9-10 flow.",
         "Go to REI Boca: shoes, pack fit, poles, rain shell, rain pants, socks, headlamp, blister kit.",
         "Order battery pack, adapters, electrolytes, vegetarian snacks.",
@@ -219,7 +219,7 @@ function renderToday() {
       dates: "Jul 5 through hike morning",
       items: [
         "Fly with medications, one hiking outfit layer, and critical docs in the personal item.",
-        "In Geneva: walk lightly, buy pharmacy backup, do not attempt a fitness transformation.",
+        "In Geneva: walk lightly, buy pharmacy backup, and skip last-minute fitness heroics.",
         "In Chamonix: suitcase stays at the hotel; hike pack carries only the overnight kit.",
         "Attend Thursday 6 p.m. boot sizing if your subgroup is doing glacier gear.",
         "On hike morning: breakfast, full water, sunscreen, hat, sunglasses, slow start."
@@ -228,7 +228,7 @@ function renderToday() {
   ];
   const hikeDays = itinerary.days.filter((day) => ["2026-07-08", "2026-07-09", "2026-07-10"].includes(day.date));
   const speakUp = [
-    "Foot rubbing. Do not wait for a blister.",
+    "Foot rubbing at the first hot spot.",
     "Dizziness, severe headache, nausea, confusion, or unusual shortness of breath.",
     "Feeling cold and unable to warm up.",
     "Running low on water.",
@@ -263,7 +263,7 @@ function renderToday() {
         <div>
           <p class="eyebrow">Preparation plan</p>
           <h2>Here is the whole plan. Do it in this order.</h2>
-          <p>You have a little over two weeks to hike day. That is not enough time to become a different athlete. It is enough time to become a prepared traveler.</p>
+          <p>You have a little over two weeks to hike day. Use them well and you will show up prepared.</p>
         </div>
       </div>
       <div class="timeline">
@@ -282,7 +282,7 @@ function renderToday() {
       <div class="grid two">
         <article class="quote-panel">
           <p class="eyebrow">The skinny</p>
-          <h3>This is serious terrain, not a survival test.</h3>
+          <h3>Serious terrain. Totally manageable.</h3>
           <p>Chamonix is famous because the mountains are huge, close, and alive with weather. Your job is simple: respect the system, follow the guide, stay warm, stay fueled, and speak up early.</p>
         </article>
         <article class="card"><div class="card-inner">
@@ -310,7 +310,7 @@ function renderToday() {
         </div></article>
         <article class="card"><div class="card-inner">
           <div class="meta-row">${sourceBadge("Firm memo: provided", "memo")}</div>
-          <h3>Do not buy this</h3>
+          <h3>Guide-provided gear</h3>
           ${list(gear.providedByGuides)}
         </div></article>
         <article class="card"><div class="card-inner">
@@ -418,7 +418,7 @@ function renderItinerary() {
 
 function renderHike() {
   const stats = [
-    ["Likely terrain", "Steep rocky alpine trail, not a flat nature walk"],
+    ["Likely terrain", "Steep, rocky alpine trail"],
     ["Official Lac Blanc from Flegere", "7 km round trip, 500 m gain/loss"],
     ["Official high point", "2,352 m / 7,717 ft"],
     ["Group structure", "About 20 hikers, 2 group leaders, 1 local guide"],
@@ -428,11 +428,11 @@ function renderHike() {
   const playByPlay = [
     {
       title: "The morning",
-      body: "Expect bustle: many hikers, group leaders, water filling, sunscreen, bathrooms, and everyone pretending they are less nervous than they are. Eat breakfast, start slow, and do not chase the competitive people."
+      body: "Expect bustle: hikers, group leaders, water filling, sunscreen, bathrooms, and a lot of people masking nerves. Eat breakfast, start slow, and let the competitive people go."
     },
     {
       title: "The climb",
-      body: "This is where Miami legs notice the Alps. The trick is small steps, poles, steady breathing, and not waiting until exhaustion to snack. A slow consistent pace beats heroic bursts."
+      body: "This is where Miami legs notice the Alps. Use small steps, poles, steady breathing, and snacks before you feel empty. A slow consistent pace beats heroic bursts."
     },
     {
       title: "The views",
@@ -444,11 +444,11 @@ function renderHike() {
     },
     {
       title: "Camp or refuge night",
-      body: "One night does not require fresh outfits. It requires dry socks, warm layers, headlamp, charged phone, and a tiny routine: change base items, eat, hydrate, organize the morning."
+      body: "One night requires dry socks, warm layers, a headlamp, a charged phone, and a tiny routine: change base items, eat, hydrate, organize the morning."
     },
     {
       title: "Glacier component",
-      body: "The memo says boots, crampons, harness, helmet, and mountaineering equipment are provided. This should feel like following a guide in technical gear, not improvising. Attend boot sizing."
+      body: "The memo says boots, crampons, harness, helmet, and mountaineering equipment are provided. Follow the guide in the technical gear they give you. Attend boot sizing."
     }
   ];
   const speakUp = [
@@ -464,10 +464,10 @@ function renderHike() {
       <div>
         <p class="eyebrow">Likely + TBC route briefing</p>
         <h2>What it will probably feel like.</h2>
-        <p>This is not a technical mountaineering trip, but it is a real alpine hike. The right mindset is calm respect: follow the guide, move steadily, and protect feet, warmth, water, and morale.</p>
+        <p>This is a real alpine hike with guide support. Bring calm respect: follow instructions, move steadily, and protect feet, warmth, water, and morale.</p>
         <div class="badge-row">
           ${badge("Beginner-friendly explanation", "green")}
-          ${badge("Not route-final", "warm")}
+          ${badge("Route TBC", "warm")}
         </div>
       </div>
       <div class="card"><div class="card-inner grid two">
@@ -494,7 +494,7 @@ function renderHike() {
         <article class="quote-panel">
           <p class="eyebrow">The skinny</p>
           <h3>Pick the slow group with pride.</h3>
-          <p>The win condition is not impressing litigators on a hill. It is finishing warm, safe, hydrated, and happy enough to enjoy the view.</p>
+          <p>The win condition: finish warm, safe, hydrated, and happy enough to enjoy the view.</p>
         </article>
         <article class="card"><div class="card-inner">
           <h3>Speak up immediately for</h3>
@@ -553,7 +553,7 @@ function renderPacking() {
       <div class="skinny-card">
         <p class="eyebrow">Friend version</p>
         <h3>Here is the skinny.</h3>
-        <p>It can get genuinely cold at night and near glacier terrain, even in July. The firm is providing the camping and glacier hardware, which is why your job is not to become a backpacker. Your job is to bring the personal layers and small systems that keep you warm, dry, fueled, blister-free, and calm.</p>
+        <p>It can get genuinely cold at night and near glacier terrain, even in July. The firm is providing the camping and glacier hardware. Bring the personal layers and small systems that keep you warm, dry, fueled, blister-free, and calm.</p>
       </div>
     </section>
     <section class="section-band">
@@ -597,7 +597,7 @@ function renderShop() {
       <div class="section-heading">
         <div>
           <p class="eyebrow">Smart premium gear</p>
-          <h2>Buy comfort, not clutter.</h2>
+          <h2>Buy the stuff that prevents problems.</h2>
           <p>The right purchases are light, dependable, and useful after this trip. Fit items in person; order backups online once sizes are known.</p>
         </div>
       </div>
@@ -688,7 +688,7 @@ function renderFood() {
     <section class="section-band">
       <article class="quote-panel">
         <h3>Simple hike snack pack</h3>
-        <p>Two bars, one nut butter, one salty nut mix, one electrolyte packet in the bottle, ginger chews, and one small treat. It is not glamorous. It works.</p>
+        <p>Two bars, one nut butter, one salty nut mix, one electrolyte packet in the bottle, ginger chews, and one small treat. Boring food. Reliable legs.</p>
       </article>
     </section>
   `;
@@ -716,7 +716,7 @@ function renderTraining() {
         <div>
           <p class="eyebrow">Two-week runway</p>
           <h2>Arrive less surprised.</h2>
-          <p>This is not a fitness transformation plan. It is a specificity plan: shoes, pack, stairs, feet, pacing, and recovery.</p>
+          <p>This plan trains the variables that matter: shoes, pack, stairs, feet, pacing, and recovery.</p>
         </div>
       </div>
       <div class="timeline">
@@ -735,7 +735,7 @@ function renderTraining() {
       <article class="card"><div class="card-inner">
         <h3>Foot rules</h3>
         ${list([
-          "Toenails short enough not to hit the shoe on descents.",
+          "Toenails short enough to avoid toe-box impact on descents.",
           "Hiking socks only; no cotton.",
           "Treat hot spots immediately with tape or blister pads.",
           "If shoes feel wrong at home, they will feel worse in the Alps."
@@ -774,7 +774,7 @@ function renderMagic() {
       image: "assets/mont-blanc-glacier-1800.jpg",
       title: "Ice and Mont Blanc",
       label: "The glacier story",
-      text: "Glaciers are not just white scenery. They are moving ice that carved the valley and still shapes the route decisions.",
+      text: "Glaciers are moving ice. They carved the valley and still shape route decisions.",
       credit: "Ximonic / Wikimedia Commons"
     },
     {
@@ -788,7 +788,7 @@ function renderMagic() {
   const chapters = [
     {
       title: "Why the Alps had to rise",
-      text: "The Alps are the physical consequence of a slow collision. Africa and Europe moved toward each other, the ancient Tethys seafloor was squeezed, and old ocean sediments plus deep crystalline rocks were folded, shoved, and lifted. Mountains are not scenery first; they are pressure made visible."
+      text: "The Alps came from a slow collision. Africa and Europe moved toward each other, the ancient Tethys seafloor was squeezed, and old ocean sediments plus deep crystalline rocks were folded, shoved, and lifted. You are looking at pressure turned into rock."
     },
     {
       title: "Why Chamonix feels so dramatic",
@@ -800,7 +800,7 @@ function renderMagic() {
     },
     {
       title: "Why guides matter here",
-      text: "Chamonix helped invent modern mountaineering. Mont Blanc was first climbed in 1786, and the local guide culture became famous because this terrain rewards knowledge. A guide is not just a leader; they are the human interface between visitors and a living mountain system."
+      text: "Chamonix helped invent modern mountaineering. Mont Blanc was first climbed in 1786, and the local guide culture became famous because this terrain rewards knowledge. A guide turns the mountain from spectacle into a route you can move through."
     },
     {
       title: "What to notice",
@@ -863,7 +863,7 @@ function renderMagic() {
     <section class="section-band">
       <article class="quote-panel">
         <p class="eyebrow">One thing to remember</p>
-        <h3>The view is not the prize after the hard part. The hard part is what makes the view legible.</h3>
+        <h3>The work makes the view legible.</h3>
       </article>
     </section>
   `;
@@ -911,7 +911,7 @@ function renderEmergency() {
           ${list(speak)}
         </div></article>
         <article class="card"><div class="card-inner">
-          <h3>Do not buy</h3>
+          <h3>Guide-provided gear</h3>
           ${list(gear.providedByGuides)}
         </div></article>
       </div>
