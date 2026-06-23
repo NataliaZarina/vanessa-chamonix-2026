@@ -66,7 +66,7 @@
       "packSection": "Carry on hike",
       "weightTarget": "Aim under 3 lb empty",
       "buyAtREI": true,
-      "whereToBuy": "Fit in person with 10-15 lb of store weight. Hip belt should carry weight without bruising.",
+      "whereToBuy": "Fit in person with 10-15 lb of store weight. With the right fit, the hip belt carries the load without bruising.",
       "decision": "Choose 24-28 L for the overnight. A real hip belt is worth it.",
       "notes": "Easy hike memo says about 20 L or less; hard hike up to 30 L. The overnighter needs room for layers; camping gear is provided.",
       "options": [
@@ -137,7 +137,7 @@
       "category": "Safety",
       "item": "Headlamp or flashlight with fresh battery",
       "required": true,
-      "source": "Firm memo - a must for overnight",
+      "source": "Firm memo - overnight item",
       "packSection": "Carry on hike",
       "weightTarget": "Under 4 oz",
       "buyAtREI": true,
@@ -308,7 +308,7 @@
       "packSection": "Carry on hike",
       "weightTarget": "8-13 oz",
       "buyAtREI": true,
-      "whereToBuy": "Try at REI with rain shell over it. It must compress small.",
+      "whereToBuy": "Try at REI with rain shell over it. Look for a small compressed size.",
       "decision": "This is the emergency warmth layer.",
       "notes": "Synthetic handles damp better; down is lighter. Either is fine if packable.",
       "options": [
@@ -458,8 +458,8 @@
       "packSection": "Carry on hike",
       "weightTarget": "8-14 oz",
       "buyAtREI": true,
-      "whereToBuy": "Try with puffy underneath; sleeves must cover wrists when poles are in hand.",
-      "decision": "Non-negotiable. Alpine thunderstorms are common in July.",
+      "whereToBuy": "Try with puffy underneath. Look for sleeves that cover wrists when poles are in hand.",
+      "decision": "Bring this for alpine rain and storms; July weather can change fast.",
       "notes": "A cute water-resistant windbreaker will fail in alpine rain.",
       "options": [
         {

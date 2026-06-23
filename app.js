@@ -1,5 +1,6 @@
 const ROUTES = [
   { id: "today", label: "Homepage", icon: "compass" },
+  { id: "intro", label: "Hiking 101", icon: "footprints" },
   { id: "packing", label: "Packing", icon: "check-square" },
   { id: "shop", label: "Shop", icon: "shopping-bag" },
   { id: "food", label: "Food", icon: "apple" },
@@ -124,11 +125,12 @@ function renderHero() {
         </div>
         <div>
           <p class="eyebrow">Chamonix, Geneva, Lake Como</p>
-          <h2>Hi Vanessa. Here is the signal.</h2>
-          <p>You are going to Chamonix, one of the world capitals of mountaineering. Big terrain, real weather, serious guides, absurdly good views. This is going to be a great trip.</p>
+          <h2>Hi Vanessa. Start here.</h2>
+          <p>You are going to Chamonix, one of the world's great mountaineering capitals. The town sits under Mont Blanc, the hiking is famous for a reason, and the views are wildly out of proportion to how close everything feels. This is going to be a great trip.</p>
         </div>
         <div class="action-row">
           <a class="primary-button" href="#packing" data-jump="packing">${icon("check-square")} Start packing</a>
+          <button class="secondary-button" type="button" data-jump="intro">${icon("footprints")} Hiking 101</button>
           <button class="secondary-button" type="button" data-home-target="home-plan">${icon("list-checks")} Read the plan</button>
         </div>
       </div>
@@ -141,6 +143,7 @@ function renderHero() {
         <button type="button" data-home-target="home-routes">Hikes</button>
         <button type="button" data-home-target="home-plan">Plan</button>
         <button type="button" data-home-target="home-packing">Packing</button>
+        <button type="button" data-jump="intro">Hiking 101</button>
         <button type="button" data-home-target="home-safety">Safety</button>
       </div>
     </section>
@@ -148,22 +151,22 @@ function renderHero() {
       <div class="brief-card">
         <div>
           <p class="eyebrow">Executive summary</p>
-          <h2>${cd.days} ${escapeHtml(cd.label)}. Enough time, if you move in order.</h2>
+          <h2>${cd.days} ${escapeHtml(cd.label)}. The trip is close, and the prep is manageable.</h2>
         </div>
         <div class="brief-grid">
           <div>
-            <strong>What this is</strong>
+            <strong>The setup</strong>
             <p>A guided overnight alpine hike with a large firm group. The firm memo says groups are about 20 hikers with local guide support.</p>
             ${sourceBadge("Firm memo", "memo")}
           </div>
           <div>
-            <strong>What to respect</strong>
-            <p>Cold nights, fast weather, rocky ground, and pack fit. Real mountains. Respect them and the trip gets simpler.</p>
+            <strong>Weather and terrain</strong>
+            <p>Town can be warm while the trail or camp is windy, wet, or cold. Rocky footing makes shoe fit, poles, and pack comfort matter more than speed.</p>
             ${sourceBadge("Firm memo + planner read", "mixed")}
           </div>
           <div>
-            <strong>What wins</strong>
-            <p>Broken-in shoes, sodium plus water, a 15 lb-ish pack, slow pace, early foot care, and zero ego about group speed.</p>
+            <strong>The practical edge</strong>
+            <p>Test shoes and socks before flying. Carry electrolytes or salty snacks because long climbing can bring cramps when sweat, fatigue, and low salt stack up. Choose the group pace that lets you breathe normally.</p>
             ${sourceBadge("Planner recommendation", "planner")}
           </div>
         </div>
@@ -181,14 +184,14 @@ function renderToday() {
       source: "Official Chamonix route page",
       stats: "7 km round trip. 500 m gain/loss. High point 2,352 m. Listed difficult/high-gradient.",
       meaning: "This is the classic version: more climbing, more leg burn, more payoff. Think rocky steps, poles useful, slow steady pace.",
-      do: "Start slow, eat every 45-60 minutes, add electrolytes/salty snacks, and treat hot spots immediately."
+      tip: "Start easy, snack before hunger, and put an electrolyte packet in one bottle. Long climbs in warm weather can cramp legs when fluid, salt, and fatigue all hit at once."
     },
     {
       name: "Likely hike 2: Lac Blanc from Index",
       source: "Official Chamonix route page",
       stats: "2.9 km. About 30 m gain/loss. High point 2,396 m. Listed medium; lift/weather dependent.",
       meaning: "Shorter on paper, still high alpine. The lift does a lot of the climbing; weather and trail surface still matter.",
-      do: "Pack the layers even if the distance looks short. Higher altitude can mean colder wind and sharper sun."
+      tip: "Keep warm and rain layers easy to reach, even if the distance looks short. Higher altitude can mean colder wind and sharper sun."
     }
   ];
   const prepBlocks = [
@@ -253,7 +256,7 @@ function renderToday() {
             <h3>${escapeHtml(route.name)}</h3>
             <p><strong>Stats:</strong> ${escapeHtml(route.stats)}</p>
             <p><strong>Translation:</strong> ${escapeHtml(route.meaning)}</p>
-            <p><strong>Do this:</strong> ${escapeHtml(route.do)}</p>
+            <p><strong>Good move:</strong> ${escapeHtml(route.tip)}</p>
           </div></article>
         `).join("")}
       </div>
@@ -262,8 +265,8 @@ function renderToday() {
       <div class="section-heading">
         <div>
           <p class="eyebrow">Preparation plan</p>
-          <h2>Here is the whole plan. Do it in this order.</h2>
-          <p>You have a little over two weeks to hike day. Use them well and you will show up prepared.</p>
+          <h2>Prep map, week by week.</h2>
+          <p>The point is simple: fit the gear, test it once or twice, then pack early enough to fix anything annoying.</p>
         </div>
       </div>
       <div class="timeline">
@@ -283,7 +286,7 @@ function renderToday() {
         <article class="quote-panel">
           <p class="eyebrow">The skinny</p>
           <h3>Serious terrain. Totally manageable.</h3>
-          <p>Chamonix is famous because the mountains are huge, close, and alive with weather. Your job is simple: respect the system, follow the guide, stay warm, stay fueled, and speak up early.</p>
+          <p>Chamonix is famous because the mountains are huge, close, and alive with weather. Follow the guide, keep warm layers and fuel easy to reach, and speak up early if you are not feeling well: dizziness, nausea, unusual breathlessness, chills, foot pain, or running low on water.</p>
         </article>
         <article class="card"><div class="card-inner">
           <p class="eyebrow">REI run</p>
@@ -305,8 +308,8 @@ function renderToday() {
       <div class="grid three">
         <article class="card"><div class="card-inner">
           <div class="meta-row">${sourceBadge("Firm memo: required", "memo")}</div>
-          <h3>Non-negotiables</h3>
-          ${list(["Broken-in hiking footwear", "20-30 L pack", "2-3 L water capacity", "Rain jacket and rain pants", "Puffy jacket", "Headlamp", "Sunscreen, sunglasses, hat"])}
+          <h3>Firm-required items</h3>
+          ${list(["Hiking footwear tested before the flight", "20-30 L pack", "2-3 L water capacity", "Rain jacket and rain pants", "Puffy jacket", "Headlamp", "Sunscreen, sunglasses, hat"])}
         </div></article>
         <article class="card"><div class="card-inner">
           <div class="meta-row">${sourceBadge("Firm memo: provided", "memo")}</div>
@@ -315,8 +318,30 @@ function renderToday() {
         </div></article>
         <article class="card"><div class="card-inner">
           <div class="meta-row">${sourceBadge("Planner recommendation", "planner")}</div>
-          <h3>Small things that save the day</h3>
+          <h3>Small things beginners are glad to have</h3>
           ${list(["Blister kit in an outside pocket", "Electrolytes plus salty snacks", "Zip bags for trash/wet items", "Battery pack", "Dry spare socks"])}
+        </div></article>
+      </div>
+      <div class="grid four pro-tip-grid">
+        <article class="card"><div class="card-inner">
+          <div class="meta-row">${sourceBadge("Planner recommendation", "planner")}</div>
+          <h3>Cold shows up when you stop</h3>
+          <p>Put the puffy and rain shell near the top of the pack. After a climb, sweat cools quickly during breaks or at camp.</p>
+        </div></article>
+        <article class="card"><div class="card-inner">
+          <div class="meta-row">${sourceBadge("Planner recommendation", "planner")}</div>
+          <h3>Water has real weight</h3>
+          <p>Two liters weighs about 4.4 lb. Three liters weighs about 6.6 lb. Start full, then follow the guide's refill plan so the pack stays reasonable.</p>
+        </div></article>
+        <article class="card"><div class="card-inner">
+          <div class="meta-row">${sourceBadge("Planner recommendation", "planner")}</div>
+          <h3>Hot spots are early warnings</h3>
+          <p>A warm rub on the heel or toe is the moment for tape, blister pad, or a sock change. Waiting turns a tiny fix into a long descent.</p>
+        </div></article>
+        <article class="card"><div class="card-inner">
+          <div class="meta-row">${sourceBadge("Firm memo + planner read", "mixed")}</div>
+          <h3>Camp is basic</h3>
+          <p>The firm provides tents, sleeping bags, and pads. Keep headlamp, dry socks, toothbrush, layers, meds, and bathroom kit where they are easy to find in the dark.</p>
         </div></article>
       </div>
       <div class="action-row section-actions">
@@ -364,6 +389,138 @@ function renderToday() {
       <div class="calm-box">
         <strong>Source key:</strong> Firm memo means the PDF explicitly says it. Official Chamonix means route/weather/trail information from Chamonix tourism pages. Planner recommendation means I am adding a beginner-friendly risk reducer.
       </div>
+    </section>
+  `;
+}
+
+function renderIntro() {
+  const basics = [
+    {
+      title: "Alpine hiking has a rhythm",
+      source: sourceBadge("Planner recommendation", "planner"),
+      body: "Think steady walking over uneven ground: rock steps, dirt, gravel, wet patches, and occasional narrow sections. Short steps help on climbs. Poles help on descents."
+    },
+    {
+      title: "A good pace feels almost too easy at first",
+      source: sourceBadge("Planner recommendation", "planner"),
+      body: "The right pace leaves enough breath for short sentences. Fast groups may surge early. Guided trips normally have a slower group, and that group is often the most pleasant place to be."
+    },
+    {
+      title: "Weather changes by elevation",
+      source: sourceBadge("Official Chamonix + planner read", "mixed"),
+      body: "Chamonix town can feel summery while the trail gets windy or damp. Keep the rain shell and puffy near the top of the pack so a break or cloud layer does not become a chill."
+    },
+    {
+      title: "Food is part of pacing",
+      source: sourceBadge("Planner recommendation", "planner"),
+      body: "Start snacking before hunger. Long climbs burn more than expected, and sweat removes salt. A bar, salty nuts, and an electrolyte packet can prevent the shaky, crampy feeling that ruins good views."
+    },
+    {
+      title: "Feet send early signals",
+      source: sourceBadge("Planner recommendation", "planner"),
+      body: "A hot or rubbing spot is useful information. Stop, tape it, change socks, or adjust laces while it is still small. Guides are used to this; nobody wins by hiding foot pain."
+    },
+    {
+      title: "The guide sets the mountain plan",
+      source: sourceBadge("Firm memo + official Chamonix", "mixed"),
+      body: "The firm memo says each group has local guide support. Weather, trail conditions, lift timing, and group pace can change the plan. That is normal in alpine terrain."
+    }
+  ];
+  const overnight = [
+    {
+      title: "What camp night is like",
+      source: sourceBadge("Firm memo + planner read", "mixed"),
+      body: "The firm says tents, sleeping bags, and sleeping pads are provided. Expect a simple evening: arrive, add warm layers, eat, hydrate, find the headlamp, organize tomorrow's clothes, and sleep as well as the mountain allows."
+    },
+    {
+      title: "Warmth after walking",
+      source: sourceBadge("Planner recommendation", "planner"),
+      body: "The coldest feeling often arrives after the effort stops. Change damp socks or base layers if needed, put on the puffy before getting chilled, and keep the rain shell handy if wind picks up."
+    },
+    {
+      title: "Bathroom reality",
+      source: sourceBadge("Firm memo: carry toilet paper", "memo"),
+      body: "Bathroom setup is still a firm question. Until confirmed, carry a small toilet paper kit in a zip bag. If there is no proper toilet or trash, pack out paper and follow the guide's instructions."
+    },
+    {
+      title: "Morning reset",
+      source: sourceBadge("Planner recommendation", "planner"),
+      body: "Before leaving camp: drink, eat, check feet, put sunscreen on early, and make sure headlamp, meds, rain shell, puffy, snacks, and water are easy to reach."
+    }
+  ];
+  const glacier = [
+    "Firm memo says Saturday glacier boots, crampons, harness, helmet, and mountaineering equipment are provided.",
+    "Attend the Thursday 6 p.m. boot sizing if assigned. A small fit issue in town is much easier than a boot problem on ice.",
+    "On glacier terrain, listen first and move when the guide says to move. The gear can feel awkward for a minute; that is expected."
+  ];
+  const tired = [
+    "Shorten the stride instead of forcing bigger steps.",
+    "Take a small bite and a few sips before the tank feels empty.",
+    "Use poles on both sides for rocky descents.",
+    "Ask for a quick stop if you feel dizzy, nauseous, unusually breathless, cold, or foot pain."
+  ];
+
+  return `
+    <section class="section-band split-panel">
+      <div class="image-panel" role="img" aria-label="Chamonix glacier and alpine terrain"></div>
+      <div>
+        <p class="eyebrow">Intro to hiking in the Alps</p>
+        <h2>What to know before the trail starts.</h2>
+        <p>Alpine hiking runs on small systems: stable shoes, light pack, warm layers, water, salt, food, and honest communication with the guide. Once those are handled, the day gets much calmer.</p>
+        <div class="badge-row">
+          ${badge("Beginner-friendly", "green")}
+          ${badge("Guide-supported", "blue")}
+          ${badge("Route still TBC", "warm")}
+        </div>
+      </div>
+    </section>
+    <section class="section-band">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The trail</p>
+          <h2>How the hiking will feel.</h2>
+          <p>The challenge is steady effort plus uneven footing. Fitness helps, but comfort comes from pacing, layers, fuel, and speaking up while problems are still small.</p>
+        </div>
+      </div>
+      <div class="grid three">
+        ${basics.map((item) => `
+          <article class="card"><div class="card-inner">
+            <div class="meta-row">${item.source}</div>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(item.body)}</p>
+          </div></article>
+        `).join("")}
+      </div>
+    </section>
+    <section class="section-band">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Overnight basics</p>
+          <h2>What happens when the group sleeps out.</h2>
+          <p>The overnight is more camping than hotel. The trick is to make the evening boring in the best way: dry layer, warm layer, food, water, headlamp, bathroom kit, sleep.</p>
+        </div>
+      </div>
+      <div class="grid four">
+        ${overnight.map((item) => `
+          <article class="card"><div class="card-inner">
+            <div class="meta-row">${item.source}</div>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(item.body)}</p>
+          </div></article>
+        `).join("")}
+      </div>
+    </section>
+    <section class="section-band grid two">
+      <article class="card"><div class="card-inner">
+        <div class="meta-row">${sourceBadge("Firm memo: provided gear", "memo")}</div>
+        <h3>Glacier component</h3>
+        ${list(glacier)}
+      </div></article>
+      <article class="quote-panel">
+        <p class="eyebrow">When tired</p>
+        <h3>Make the problem smaller.</h3>
+        ${list(tired)}
+      </article>
     </section>
   `;
 }
@@ -464,7 +621,7 @@ function renderHike() {
       <div>
         <p class="eyebrow">Likely + TBC route briefing</p>
         <h2>What it will probably feel like.</h2>
-        <p>This is a real alpine hike with guide support. Bring calm respect: follow instructions, move steadily, and protect feet, warmth, water, and morale.</p>
+        <p>This is a real alpine hike with guide support. The practical focus is simple: follow instructions, move steadily, and protect feet, warmth, water, and morale.</p>
         <div class="badge-row">
           ${badge("Beginner-friendly explanation", "green")}
           ${badge("Route TBC", "warm")}
@@ -551,9 +708,9 @@ function renderPacking() {
         <strong>Pack weight target:</strong> ${escapeHtml(gear.packWeightTargets.total)}. The campsite gear and glacier gear are provided, so you are packing layers, water, snacks, safety items, and tiny overnight basics.
       </div>
       <div class="skinny-card">
-        <p class="eyebrow">Friend version</p>
-        <h3>Here is the skinny.</h3>
-        <p>It can get genuinely cold at night and near glacier terrain, even in July. The firm is providing the camping and glacier hardware. Bring the personal layers and small systems that keep you warm, dry, fueled, blister-free, and calm.</p>
+        <p class="eyebrow">What to know</p>
+        <h3>Exposure beats the calendar.</h3>
+        <p>July can feel warm in town and cold near glacier terrain or camp. The firm is providing the camping and glacier hardware. The personal packing focus is layers, water, snacks, headlamp, meds, foot care, and a tiny overnight routine that keeps everything easy to find.</p>
       </div>
     </section>
     <section class="section-band">
@@ -760,55 +917,63 @@ function renderMagic() {
       image: "assets/lac-blanc-2000.jpg",
       title: "Lac Blanc",
       label: "Likely bucket-list view",
-      text: "This is the balcony feeling: blue water, broken granite, and Mont Blanc across the valley.",
+      text: "A high lake with Mont Blanc across the valley. On a calm day, the reflection is the reason hikers remember this route for years.",
       credit: "Tiia Monto / Wikimedia Commons"
     },
     {
       image: "assets/flegere-view-1800.jpg",
       title: "La Flegere side",
       label: "Where the valley opens",
-      text: "From this side, you read Chamonix like a map: town below, glaciers opposite, high trails underfoot.",
+      text: "This side gives the grandstand view: Chamonix below, glaciers opposite, and the trail threading through the Aiguilles Rouges.",
       credit: "Ximonic / Wikimedia Commons"
     },
     {
       image: "assets/mont-blanc-glacier-1800.jpg",
       title: "Ice and Mont Blanc",
       label: "The glacier story",
-      text: "Glaciers are moving ice. They carved the valley and still shape route decisions.",
+      text: "Those white folds are moving ice. Glaciers carved the valley and still influence routes, weather calls, and the feel of the place.",
       credit: "Ximonic / Wikimedia Commons"
     },
     {
       image: "assets/mer-de-glace-1800.jpg",
       title: "Mer de Glace",
       label: "The famous ice river",
-      text: "Chamonix became mythic because ice, granite, and human curiosity all meet at an unusually dramatic scale.",
+      text: "The Sea of Ice helped make Chamonix famous: a glacier so large it became part of the valley's identity.",
       credit: "Wikimedia Commons"
     }
   ];
   const chapters = [
     {
-      title: "Why the Alps had to rise",
-      text: "The Alps came from a slow collision. Africa and Europe moved toward each other, the ancient Tethys seafloor was squeezed, and old ocean sediments plus deep crystalline rocks were folded, shoved, and lifted. You are looking at pressure turned into rock."
+      title: "A valley with altitude drama",
+      text: "Chamonix feels theatrical because the valley is narrow and the vertical relief is huge. One moment you are near cafes and flower boxes; a few glances upward, and Mont Blanc, icefields, and granite spires fill the sky."
     },
     {
-      title: "Why Chamonix feels so dramatic",
-      text: "The Mont Blanc massif is full of hard granite and gneiss, then ice carved the valleys into steep relief. That is why the town can feel gentle while enormous needles and glaciers rise straight above it. The landscape has contrast because two forces did opposite things: collision lifted, glaciers cut."
+      title: "The mountains were built by collision",
+      text: "The Alps rose as the African and European plates pushed together over millions of years. Ocean sediments, deep crystalline rocks, and enormous pressure produced the ridges and peaks you see around Mont Blanc."
     },
     {
-      title: "Why Lac Blanc is a bucket-list view",
-      text: "If your route reaches the Aiguilles Rouges side, you are standing on the balcony opposite Mont Blanc. The lake and rocky basin frame the white massif across the valley, which is why hikers all over the world put this route on their Chamonix list."
+      title: "Ice gave the valley its shape",
+      text: "Glaciers carved the valley into a broad U shape, polished rock, moved boulders, and left the pale lakes and moraines that make the landscape feel sculpted. The ice is part of the scenery and part of the operating system."
     },
     {
-      title: "Why guides matter here",
-      text: "Chamonix helped invent modern mountaineering. Mont Blanc was first climbed in 1786, and the local guide culture became famous because this terrain rewards knowledge. A guide turns the mountain from spectacle into a route you can move through."
+      title: "Chamonix helped define modern adventure",
+      text: "Mont Blanc was first climbed in 1786, and the valley became a magnet for guides, climbers, scientists, artists, and travelers. The culture still feels practical: watch the weather, know the route, listen to the guide, celebrate the view."
     },
     {
-      title: "What to notice",
-      text: "Look for the color bands: dark needles, white glacier, green larch slopes, blue lake. Listen for cowbells lower down and wind higher up. In the Aiguilles Rouges reserve, possible wildlife includes ibex, chamois, marmots, ptarmigan, and golden eagles."
+      title: "The Aiguilles Rouges are the balcony",
+      text: "If the route goes toward Lac Blanc, the trail is likely on the Aiguilles Rouges side of the valley. That matters because distance creates the postcard: lake and red-gray rock in front, the Mont Blanc massif across the way."
     },
     {
-      title: "Why it matters",
-      text: "This trip is special because it is a threshold experience: Miami flatland body, alpine weather, a huge group, a real overnight, and then the sudden realization that the body can carry you into a place you used to only see in photos."
+      title: "Small life in a severe place",
+      text: "Look for ibex on rocky slopes, chamois moving fast across steep ground, marmots near meadows, and golden eagles riding thermals. Alpine flowers can be tiny and vivid because the growing season is short."
+    },
+    {
+      title: "How to look",
+      text: "Scan in layers: valley floor, tree line, rock, snow, then cloud. Notice where trails cross old boulder fields, where meltwater turns lakes milky, and where weather gathers around summits before it reaches the path."
+    },
+    {
+      title: "Why this trip matters",
+      text: "This is one of those travel moments that changes the scale of ordinary life. Miami is flat, humid, bright, and sea-level; Chamonix is vertical, glacial, crisp, and old. Carrying yourself into that contrast is the memory."
     }
   ];
 
@@ -816,9 +981,9 @@ function renderMagic() {
     <section class="section-band split-panel">
       <div class="image-panel" role="img" aria-label="Mer de Glace glacier near Chamonix"></div>
       <div>
-        <p class="eyebrow">The Alps, from first principles</p>
-        <h2>What you are really walking through.</h2>
-        <p>Here is the useful version: continents collided, rock got shoved upward, glaciers carved the valleys, and Chamonix ended up with giant peaks sitting almost on top of town. Once you know that, the view stops being wallpaper and starts reading like evidence.</p>
+        <p class="eyebrow">Alps Magic</p>
+        <h2>Why Chamonix feels unreal.</h2>
+        <p>Chamonix sits in a narrow valley where everyday life happens under huge vertical drama: cafe terraces, church bells, trail signs, cable cars, then Mont Blanc and its glaciers filling the sky. The mountains feel close because the valley floor and the high peaks are stacked tightly together.</p>
       </div>
     </section>
     <section class="section-band">
@@ -863,7 +1028,8 @@ function renderMagic() {
     <section class="section-band">
       <article class="quote-panel">
         <p class="eyebrow">One thing to remember</p>
-        <h3>The work makes the view legible.</h3>
+        <h3>Let the place be bigger than the checklist.</h3>
+        <p>Look up often. The view is pressure, ice, weather, and human curiosity written at mountain scale.</p>
       </article>
     </section>
   `;
@@ -1002,6 +1168,7 @@ function render() {
   const app = $("#app");
   const pageMap = {
     today: renderToday,
+    intro: renderIntro,
     itinerary: renderItinerary,
     hike: renderHike,
     packing: renderPacking,

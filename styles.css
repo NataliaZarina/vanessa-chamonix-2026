@@ -535,6 +535,10 @@ h3 {
   margin-top: 1rem;
 }
 
+.pro-tip-grid {
+  margin-top: 1rem;
+}
+
 .skinny-card {
   margin-top: 1rem;
   border: 1px solid rgba(217, 139, 99, 0.28);
@@ -914,6 +918,14 @@ h3 {
 .quote-panel h3,
 .quote-panel p {
   color: var(--paper);
+}
+
+.quote-panel .soft-list li {
+  color: rgba(255, 253, 248, 0.88);
+}
+
+.quote-panel .soft-list li::before {
+  background: var(--sun);
 }
 
 .source-list {
