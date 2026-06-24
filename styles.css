@@ -286,32 +286,34 @@ h3 {
 .source-chip {
   display: inline-flex;
   width: fit-content;
+  border: 1px solid rgba(41, 50, 56, 0.16);
   border-radius: 999px;
   padding: 0.28rem 0.5rem;
   font-size: 0.66rem;
   font-weight: 900;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(7, 23, 28, 0.12);
 }
 
 .source-chip.memo {
-  background: rgba(21, 74, 66, 0.1);
-  color: var(--larch);
+  background: #f6e58d;
+  color: #24330f;
 }
 
 .source-chip.official {
-  background: rgba(47, 127, 159, 0.12);
-  color: #1b5c7a;
+  background: #c8edf7;
+  color: #123d51;
 }
 
 .source-chip.planner {
-  background: rgba(217, 139, 99, 0.16);
-  color: #995934;
+  background: #ffd2bd;
+  color: #6c2c10;
 }
 
 .source-chip.mixed {
-  background: rgba(138, 160, 94, 0.16);
-  color: #52682d;
+  background: #d8f0b1;
+  color: #2c4113;
 }
 
 .pill {
