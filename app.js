@@ -942,41 +942,6 @@ function renderMagic() {
       credit: "Wikimedia Commons"
     }
   ];
-  const chapters = [
-    {
-      title: "A valley with altitude drama",
-      text: "Chamonix feels theatrical because the valley is narrow and the vertical relief is huge. One moment you are near cafes and flower boxes; a few glances upward, and Mont Blanc, icefields, and granite spires fill the sky."
-    },
-    {
-      title: "The mountains were built by collision",
-      text: "The Alps rose as the African and European plates pushed together over millions of years. Ocean sediments, deep crystalline rocks, and enormous pressure produced the ridges and peaks you see around Mont Blanc."
-    },
-    {
-      title: "Ice gave the valley its shape",
-      text: "Glaciers carved the valley into a broad U shape, polished rock, moved boulders, and left the pale lakes and moraines that make the landscape feel sculpted. The ice is part of the scenery and part of the operating system."
-    },
-    {
-      title: "Chamonix helped define modern adventure",
-      text: "Mont Blanc was first climbed in 1786, and the valley became a magnet for guides, climbers, scientists, artists, and travelers. The culture still feels practical: watch the weather, know the route, listen to the guide, celebrate the view."
-    },
-    {
-      title: "The Aiguilles Rouges are the balcony",
-      text: "If the route goes toward Lac Blanc, the trail is likely on the Aiguilles Rouges side of the valley. That matters because distance creates the postcard: lake and red-gray rock in front, the Mont Blanc massif across the way."
-    },
-    {
-      title: "Small life in a severe place",
-      text: "Look for ibex on rocky slopes, chamois moving fast across steep ground, marmots near meadows, and golden eagles riding thermals. Alpine flowers can be tiny and vivid because the growing season is short."
-    },
-    {
-      title: "How to look",
-      text: "Scan in layers: valley floor, tree line, rock, snow, then cloud. Notice where trails cross old boulder fields, where meltwater turns lakes milky, and where weather gathers around summits before it reaches the path."
-    },
-    {
-      title: "Why this trip matters",
-      text: "This is one of those travel moments that changes the scale of ordinary life. Miami is flat, humid, bright, and sea-level; Chamonix is vertical, glacial, crisp, and old. Carrying yourself into that contrast is the memory."
-    }
-  ];
-
   return `
     <section class="section-band split-panel">
       <div class="image-panel" role="img" aria-label="Mer de Glace glacier near Chamonix"></div>
@@ -1014,23 +979,6 @@ function renderMagic() {
         <div class="plate plate-right">Europe resists</div>
         <div class="ice-line">Ice later carves the valleys</div>
       </div>
-    </section>
-    <section class="section-band">
-      <div class="grid two">
-        ${chapters.map((chapter) => `
-          <article class="card"><div class="card-inner">
-            <h3>${escapeHtml(chapter.title)}</h3>
-            <p>${escapeHtml(chapter.text)}</p>
-          </div></article>
-        `).join("")}
-      </div>
-    </section>
-    <section class="section-band">
-      <article class="quote-panel">
-        <p class="eyebrow">One thing to remember</p>
-        <h3>Let the place be bigger than the checklist.</h3>
-        <p>Look up often. The view is pressure, ice, weather, and human curiosity written at mountain scale.</p>
-      </article>
     </section>
   `;
 }
